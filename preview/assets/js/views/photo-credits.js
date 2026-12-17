@@ -2,11 +2,12 @@ import {profilePhotos} from '../../data/profile-photos.js';
 import {careerMap} from '../../data/career-map.js';
 import {esc} from '../dom.js';
 import {validateProfilePhoto} from '../profile-photo.js';
+import {heldPhotoIds} from '../../data/photo-review.js';
 
 export function photoCreditEntries(registry=profilePhotos){
  const groups=new Map();
  for(const p of Object.values(registry)){
-  if(validateProfilePhoto(p,p.careerId).length)continue;
+  if(heldPhotoIds.has(p.careerId)||validateProfilePhoto(p,p.careerId).length)continue;
   let entry=groups.get(p.assetPath);
   if(!entry){entry={...p,profiles:[],attributions:[]};groups.set(p.assetPath,entry);}
   entry.profiles.push(p.careerId);

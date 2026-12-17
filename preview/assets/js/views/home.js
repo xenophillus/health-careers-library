@@ -1,12 +1,13 @@
 import {publishedCareerCount} from '../career-inventory.js';
 import {careerMap} from '../../data/career-map.js';
 import {profilePhotos} from '../../data/profile-photos.js';
+import {heldPhotoIds} from '../../data/photo-review.js';
 import {validateProfilePhoto} from '../profile-photo.js';
 import {featuredForPage,fitsFeaturedLayout} from '../featured-careers.js';
 import {esc} from '../dom.js';
 
 const categoryLabels={diagnosticmedicalsonographer:'Medical imaging',veterinariantechnician:'Animal care',medicallaboratoryscientist:'Laboratory science'};
-const eligibleMedia=Object.values(profilePhotos).filter(p=>!validateProfilePhoto(p,p.careerId).length&&fitsFeaturedLayout(p)&&careerMap.some(c=>c.id===p.careerId)).map(p=>({...p,id:p.careerId}));
+const eligibleMedia=Object.values(profilePhotos).filter(p=>!heldPhotoIds.has(p.careerId)&&!validateProfilePhoto(p,p.careerId).length&&fitsFeaturedLayout(p)&&careerMap.some(c=>c.id===p.careerId)).map(p=>({...p,id:p.careerId}));
 let tabStorage;try{tabStorage=globalThis.sessionStorage;}catch{}
 // Preserve the existing three-photo selection and stable in-session navigation.
 const featuredSelection=featuredForPage(eligibleMedia,tabStorage);
