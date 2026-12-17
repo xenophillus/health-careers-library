@@ -307,3 +307,9 @@ nav.profile-section-buttons button.btn,nav.profile-section-buttons button.btn:ho
 nav.profile-section-buttons button.btn:not([aria-current=true]){background:transparent!important}
 nav.profile-section-buttons button.btn:not([aria-current=true]):hover{background:rgba(255,255,255,.05)!important;color:#fff!important}
 #app nav.profile-section-buttons button.btn,#app nav.profile-section-buttons button.btn:hover,#app nav.profile-section-buttons button.btn:active{box-shadow:none!important;transform:none!important}
+
+/* ---------- 13. Side padding for panels that were open-sided in the old light design ---------- */
+#app :is(.map-card,.compare-launch,.compare-empty,.hosa-membership-card,.feature,.hosa-event-card,.hosa-international,.hosa-reflection){padding-left:28px!important;padding-right:28px!important}
+@media(max-width:700px){#app :is(.map-card,.compare-launch,.compare-empty,.hosa-membership-card,.feature,.hosa-event-card,.hosa-international,.hosa-reflection){padding-left:18px!important;padding-right:18px!important}}
+/* breathing room between stacked glass cards */
+#app :is(.hosa-event-grid,.hosa-events,.news-list,.map-grid){row-gap:18px}

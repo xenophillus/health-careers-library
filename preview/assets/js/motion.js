@@ -187,7 +187,7 @@ function updatePills() {
 addEventListener('resize', () => requestAnimationFrame(updatePills));
 
 /* ---------- 6. scroll: depth, header, back-to-top ---------- */
-const DEPTH = '.home-career,.feature,.hosa-event-card,.news-story,.map-card,.home-compare-guide';
+const DEPTH = '.home-career,.home-compare-guide';
 const DEPTH_K = [0.035, 0.065, 0.05];
 let depthEls = [];
 function collectDepth(root) {
