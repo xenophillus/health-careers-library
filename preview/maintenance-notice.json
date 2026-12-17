@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "title": "Scheduled maintenance",
+  "message": "Maintenance is scheduled for Tuesday, November 24, from midnight to 3 a.m. Central time.",
+  "startAt": null,
+  "endAt": "2026-11-24T03:00:00-06:00"
+}

@@ -1,0 +1,1263 @@
+export const healthcareNewsSources = [
+  {
+    "id": "science-news-explores",
+    "title": "Science News Explores",
+    "url": "https://www.snexplores.org/topic/health-medicine",
+    "type": "Student-friendly science reporting",
+    "description": "Clear health and medicine stories written for learners. Explore how researchers investigate the body, disease, and new technology.",
+    "checkedAt": "2026-10-30"
+  },
+  {
+    "id": "nih-research-matters",
+    "title": "NIH Research Matters",
+    "url": "https://www.nih.gov/news-events/nih-research-matters",
+    "type": "Research highlights",
+    "description": "Weekly summaries of biomedical research, with links to the studies behind the findings.",
+    "checkedAt": "2026-10-30"
+  },
+  {
+    "id": "kff-health-news",
+    "title": "KFF Health News",
+    "url": "https://kffhealthnews.org/",
+    "type": "Independent health reporting",
+    "description": "Reporting on healthcare jobs, public health, costs, and how care reaches communities.",
+    "checkedAt": "2026-10-30"
+  },
+  {
+    "id": "sciencedaily-health-medicine",
+    "title": "ScienceDaily Health & Medicine",
+    "url": "https://www.sciencedaily.com/news/health_medicine/",
+    "type": "Research news roundup",
+    "description": "A broad roundup of health research from universities and other institutions. Follow the original study links to learn more.",
+    "checkedAt": "2026-10-30",
+    "note": "Ad-supported"
+  }
+];
+
+export const experiences = [
+  {
+    "id": "srhc-clinic-careers-collective-2026",
+    "title": "1st Annual Clinic Careers Collective",
+    "summary": "Salina Regional Health Center invites high school seniors interested in healthcare to explore career opportunities in its specialty clinics.",
+    "format": "In person",
+    "formatKey": "in-person",
+    "type": "Career exploration",
+    "region": "Salina",
+    "location": "Salina Regional Health Center, downstairs conference rooms 6 and 7, 400 South Santa Fe, Salina, Kansas",
+    "status": "Drop-in event",
+    "dateLabel": "December 4, 2026",
+    "timeLabel": "5–7 p.m. Central; come and go",
+    "eligibility": "High school seniors interested in healthcare.",
+    "deadlineLabel": "Drop in during the event window",
+    "cost": "Not stated",
+    "sourceUrl": "https://www.srhc.com/careers/careers.php",
+    "sourceLabel": "Salina Regional Health Center",
+    "checkedAt": "2026-11-19",
+    "startAt": "2026-12-04T17:00:00-06:00",
+    "endAt": "2026-12-04T19:00:00-06:00",
+    "deadlineAt": null,
+    "timezone": "America/Chicago",
+    "endDate": "2026-12-04",
+    "careerIds": [],
+    "availability": "watchlist",
+    "learn": [
+      "At check-in, students receive a Clinic Passport to guide their visits to the specialty clinics.",
+      "Students can meet clinic staff and healthcare leaders, get a hands-on look at clinic work, and learn about the roles that support patient care.",
+      "Students are welcome to bring a résumé. The event will also offer résumé assistance, professional headshots, and prize drawings."
+    ],
+    "participation": "The event is open to high school seniors interested in healthcare. Students may arrive at any point during the event.",
+    "organizerTiming": "Friday, December 4, 2026, from 5 to 7 p.m. Central at Salina Regional Health Center, downstairs conference rooms 6 and 7, 400 South Santa Fe, Salina, Kansas.",
+    "careerContext": "The event introduces students to careers in specialty clinics and how clinical teams work together.",
+    "nextStep": "Event details are available on the hospital’s careers page.",
+    "ctaLabel": "View the hospital’s event information",
+    "nextStepUrl": "https://www.srhc.com/careers/careers.php"
+  },
+  {
+    "id": "kha-virtual-career-day-2027",
+    "title": "Kansas Virtual Health Care Career Day",
+    "summary": "Explore hospital careers through workplace videos and live questions with healthcare professionals from Kansas hospitals.",
+    "format": "Virtual",
+    "location": "Online; Kansas-focused",
+    "status": "Registration open",
+    "dateLabel": "February 17, 2027",
+    "timeLabel": "9 a.m.–12:30 p.m. Central",
+    "eligibility": "Kansas students and schools; minimum age or grade not stated in the 2027 announcement.",
+    "deadlineLabel": "Student registration deadline not confirmed",
+    "cost": "Free",
+    "sourceUrl": "https://www.kha-net.org/criticalissues/healthcareworkforce/healthcareers/health-care-virtual-career-day-resources/",
+    "sourceLabel": "Kansas Hospital Association",
+    "checkedAt": "2026-12-09",
+    "startAt": "2027-02-17T09:00:00-06:00",
+    "endAt": "2027-02-17T12:30:00-06:00",
+    "deadlineAt": null,
+    "timezone": "America/Chicago",
+    "careerIds": [
+      "registerednurse",
+      "medicallaboratoryscientist"
+    ],
+    "endDate": "2027-02-17",
+    "type": "Career exploration",
+    "formatKey": "virtual",
+    "region": "Kansas / online",
+    "availability": "open",
+    "learn": [
+      "Watch workplace videos and ask healthcare professionals about their roles during the live event.",
+      "Prepare a question about a career’s daily work or training."
+    ],
+    "nextStep": "Ask your teacher or counselor whether your school plans to join as a group.",
+    "ctaLabel": "View the schedule and registration",
+    "nextStepUrl": "https://www.kha-net.org/criticalissues/healthcareworkforce/healthcareers/health-care-virtual-career-day-resources/",
+    "careerContext": "Explore these related roles and consider which parts of their work interest you.",
+    "participation": "Free for Kansas students. Registration is open; ask a teacher or counselor if your school plans to watch together.",
+    "organizerTiming": "Wednesday, February 17, 2027, 9 a.m.–12:30 p.m. Central. Hosted online by the Kansas Hospital Association and its education partners.",
+    "registrationVerified": true
+  },
+  {
+    "id": "srhc-student-volunteer",
+    "title": "Salina Regional student volunteering",
+    "summary": "Support hospital staff while learning how departments work. Duties are nonclinical.",
+    "format": "In person",
+    "location": "Salina Regional Health Center, Salina, Kansas",
+    "status": "Annual program; next cycle not announced",
+    "dateLabel": "Summer; next dates not announced",
+    "timeLabel": "Arranged with the department",
+    "eligibility": "The overview requires students to be in high school when applying and meet hospital requirements. The posted 2026 guide lists a 2.5 GPA, interview and orientation; next-cycle rules need confirmation.",
+    "deadlineLabel": "Materials normally posted mid-March to mid-April; no 2027 deadline published",
+    "cost": "Next-cycle cost unknown; the 2026 guide lists a $10 shirt",
+    "sourceUrl": "https://www.srhc.com/about-us/volunteers/student-volunteers.php",
+    "sourceLabel": "Salina Regional Health Center",
+    "checkedAt": "2026-10-31",
+    "startAt": null,
+    "endAt": null,
+    "deadlineAt": null,
+    "timezone": null,
+    "careerIds": [
+      "healthcareadministrator",
+      "registerednurse"
+    ],
+    "note": "Assignments are limited and chosen by the hospital; volunteering does not provide clinical training.",
+    "additionalSources": [
+      "https://www.srhc.com/about-us/volunteers/student-volunteers-information.php"
+    ],
+    "type": "Volunteering",
+    "formatKey": "in-person",
+    "region": "Salina",
+    "availability": "watchlist",
+    "learn": [
+      "Help hospital staff with nonclinical duties in an assigned department.",
+      "Practice reliability and teamwork while learning how hospital departments operate."
+    ],
+    "nextStep": "Review the program overview with a parent or counselor. Look for the next summer’s materials before applying; check that you can commit at least 30 hours.",
+    "ctaLabel": "View volunteer program overview",
+    "careerContext": "Explore these related roles and consider which parts of their work interest you.",
+    "nextStepUrl": "https://www.srhc.com/about-us/volunteers/student-volunteers.php",
+    "participation": "High-school students contribute at least 30 summer hours, helping hospital staff with nonclinical assignments while building teamwork and reliability. Explore the application guide with a parent or counselor.",
+    "organizerTiming": "An annual summer program organized by Salina Regional Health Center. Next summer’s dates will be announced; application materials typically appear from mid-March to mid-April."
+  },
+  {
+    "id": "srhc-professional-observation",
+    "title": "Explore a Salina Regional observation experience",
+    "summary": "Watch professionals at work to explore a healthcare role. Department availability determines placement and duration.",
+    "format": "In person",
+    "location": "Salina Regional Health Center and approved affiliated locations",
+    "status": "Individual approval; confirm current eligibility",
+    "dateLabel": "By arrangement",
+    "timeLabel": "Department-dependent",
+    "eligibility": "Current intake does not state high-school age or grade rules. Ask your school and the hospital to confirm eligibility and required paperwork; older age guidance is not treated as current.",
+    "deadlineLabel": "No universal current deadline; approvals may require lead time",
+    "cost": "Not stated",
+    "sourceUrl": "https://www.srhc.com/organizational-development/student-internships.php",
+    "sourceLabel": "Salina Regional Health Center",
+    "checkedAt": "2026-10-31",
+    "startAt": null,
+    "endAt": null,
+    "deadlineAt": null,
+    "timezone": null,
+    "careerIds": [
+      "physicaltherapist",
+      "diagnosticmedicalsonographer"
+    ],
+    "note": "Observation is watching, not providing care. Submitting paperwork does not guarantee a placement.",
+    "type": "Observation",
+    "formatKey": "in-person",
+    "region": "Salina",
+    "availability": "check",
+    "learn": [
+      "Explore whether watching a professional’s work could help you understand a role.",
+      "If approved, use questions and reflection to compare the role with your interests."
+    ],
+    "nextStep": "Start with your school counselor. Confirm whether a school agreement and a high-school observation placement are available before using the hospital’s paperwork form.",
+    "ctaLabel": "Review observation requirements",
+    "careerContext": "Explore these related roles and consider which parts of their work interest you.",
+    "nextStepUrl": "https://www.srhc.com/organizational-development/student-internships.php",
+    "participation": "Start with your school counselor to explore an observation placement and review age eligibility, school agreements and approval requirements. Prepare a few questions about the professional’s daily work.",
+    "organizerTiming": "Organized through Salina Regional Health Center and approved locations. Observation dates are arranged with the department."
+  },
+  {
+    "id": "kstate-health-professions-2027",
+    "title": "K-State Health Professions Exploration Program",
+    "summary": "Explore healthcare through hands-on activities, conversations with students and professionals, and residence-hall life.",
+    "format": "In person",
+    "location": "Kansas State University, Manhattan, Kansas",
+    "status": "June 2027 announced; details pending",
+    "dateLabel": "June 2027; exact dates not announced",
+    "timeLabel": "Week-long residential sessions",
+    "eligibility": "Incoming high-school juniors and seniors (grades 11–12).",
+    "deadlineLabel": "Not announced",
+    "cost": "To be determined by K-State",
+    "sourceUrl": "https://www.hhs.k-state.edu/students/youth-programs/",
+    "sourceLabel": "Kansas State University",
+    "checkedAt": "2026-12-09",
+    "startAt": null,
+    "endAt": null,
+    "deadlineAt": null,
+    "timezone": null,
+    "careerIds": [
+      "researchscientist",
+      "epidemiologist"
+    ],
+    "note": "Hands-on learning activities are career exploration, not a clinical placement.",
+    "expiresAfterDate": "2027-06-30",
+    "expiryBasis": "Remove after the announced program month; not an exact session end date",
+    "additionalSources": [
+      "https://www.hhs.k-state.edu/summerhealthprogram/"
+    ],
+    "type": "Hands-on exploration",
+    "formatKey": "in-person",
+    "region": "Manhattan, Kansas",
+    "availability": "watchlist",
+    "learn": [
+      "Try healthcare-related activities and meet students, faculty and health professionals.",
+      "Explore health professions and academic programs while experiencing residence-hall life."
+    ],
+    "nextStep": "Review the 2027 program overview with a parent or counselor. Check for exact session dates, costs and application instructions; the interest list is not camp registration.",
+    "ctaLabel": "View the program and interest list",
+    "careerContext": "Explore these related roles and consider which parts of their work interest you.",
+    "nextStepUrl": "https://www.hhs.k-state.edu/students/youth-programs/",
+    "participation": "The program is for rising juniors and seniors. Join the interest list for updates; this does not register you for camp.",
+    "organizerTiming": "Kansas State University plans two weeklong residential sessions in Manhattan in June 2027. Exact dates and cost have not been posted."
+  },
+  {
+    "id": "kha-career-day-on-demand",
+    "title": "Watch Kansas healthcare career videos anytime",
+    "summary": "Choose a recorded career-day session or short career highlight, then compare what interests you about two jobs.",
+    "format": "Virtual / on demand",
+    "location": "Online",
+    "status": "On-demand recordings",
+    "dateLabel": "Recordings from 2023–2026",
+    "timeLabel": "Self-paced",
+    "eligibility": "Public career-exploration recordings; no grade restriction stated.",
+    "deadlineLabel": "No application deadline",
+    "cost": "No participation fee listed",
+    "sourceUrl": "https://www.kha-net.org/criticalissues/healthcareworkforce/healthcareers/health-care-virtual-career-day-resources/",
+    "sourceLabel": "Kansas Hospital Association",
+    "checkedAt": "2026-10-31",
+    "startAt": null,
+    "endAt": null,
+    "deadlineAt": null,
+    "timezone": null,
+    "careerIds": [
+      "registerednurse",
+      "medicallaboratoryscientist"
+    ],
+    "note": "Recordings are self-paced career exploration, not observation hours or clinical experience.",
+    "type": "Career exploration",
+    "formatKey": "virtual",
+    "region": "Kansas / online",
+    "availability": "on-demand",
+    "learn": [
+      "Choose a recorded Kansas career-day session or shorter career highlight.",
+      "Compare two jobs: note one daily task, one training question and something you would like to learn next."
+    ],
+    "nextStep": "Open the official resources page and choose a recording. Then open a related career profile and compare what you learned.",
+    "ctaLabel": "Browse official recordings",
+    "careerContext": "Explore these related roles and consider which parts of their work interest you.",
+    "nextStepUrl": "https://www.kha-net.org/criticalissues/healthcareworkforce/healthcareers/health-care-virtual-career-day-resources/",
+    "participation": "Choose a short career highlight or a full recorded session, then compare two roles: what interests you about their work, and what would you like to learn next?",
+    "organizerTiming": "A collection of 2023–2026 career-day recordings from the Kansas Hospital Association, available to explore at your own pace."
+  },
+  {
+    "checkedAt": "2026-10-31",
+    "startAt": null,
+    "endAt": null,
+    "deadlineAt": null,
+    "timezone": null,
+    "availability": "watchlist",
+    "formatKey": "in-person",
+    "format": "In person",
+    "careerContext": "Explore these related roles and consider which parts of their work interest you.",
+    "id": "salina-doc-for-a-day",
+    "title": "Doc for a Day — Salina",
+    "type": "Hands-on exploration",
+    "region": "Salina",
+    "summary": "Explore the path to becoming a physician. A previous Salina Regional Health Center and KU School of Medicine–Salina program paired high-school students with medical students for workshops and conversations about medicine.",
+    "learn": [
+      "The 2025 program included medical procedure workshops and medical-school discussion.",
+      "Use the previous program outline to decide what you would like to ask a physician or medical student."
+    ],
+    "eligibility": "Next-cycle eligibility is not announced here. The 2025 event invited high-school juniors and seniors, with preference for seniors; do not assume those rules apply to the next event.",
+    "location": "Previous venue: KU School of Medicine–Salina, 138 N. Santa Fe, Salina, Kansas",
+    "dateLabel": "Next event not confirmed; previous event April 2, 2025",
+    "timeLabel": "Next schedule not announced",
+    "deadlineLabel": "Next registration deadline not announced; the March 5, 2025 deadline has passed",
+    "cost": "Next cost unknown; the 2025 flyer listed $25",
+    "note": "The linked announcement and form are historical. They are not an invitation to register for a new event.",
+    "nextStep": "Ask your school counselor about the next Doc for a Day announcement from Salina Regional Health Center and KU School of Medicine–Salina. Do not submit the old registration form.",
+    "ctaLabel": "Read the previous program announcement",
+    "sourceUrl": "https://www.ellsaline.org/vnews/display.v/ART/67b3780ea5432",
+    "sourceLabel": "SRHC / KU School of Medicine–Salina, 2025 flyer via Ell-Saline USD 307",
+    "additionalSources": [
+      "https://www.ellsaline.org/vimages/shared/vnews/stories/67b3780ea5432/Doc%20for%20a%20Day%20Registration%20%202025%20Fillable.pdf"
+    ],
+    "careerIds": [
+      "physicianmddo",
+      "surgeon"
+    ],
+    "nextStepUrl": "https://www.ellsaline.org/vnews/display.v/ART/67b3780ea5432",
+    "participation": "The previous program brought high-school juniors and seniors to KU’s Salina campus to learn alongside medical students. Ask your school counselor about the next opportunity.",
+    "organizerTiming": "Presented by Salina Regional Health Center and KU School of Medicine–Salina. The next event date will be announced; the linked 2025 program gives a look at the experience."
+  },
+  {
+    "checkedAt": "2026-10-31",
+    "startAt": null,
+    "endAt": null,
+    "deadlineAt": null,
+    "timezone": null,
+    "availability": "watchlist",
+    "formatKey": "in-person",
+    "format": "In person",
+    "careerContext": "Explore these related roles and consider which parts of their work interest you.",
+    "id": "kansas-hosa-state-2027",
+    "title": "Kansas HOSA State Leadership Conference",
+    "type": "Conference",
+    "region": "Wichita, Kansas",
+    "summary": "HOSA members get to experience healthcare competitions, career exhibits and workshops while connecting with students from across Kansas.",
+    "learn": [
+      "Prepare for a healthcare-related competitive event with your chapter and advisor.",
+      "Explore career exhibits and breakout sessions, and practice teamwork and communication."
+    ],
+    "eligibility": "For Kansas HOSA members affiliated for the current school year. Your chapter advisor handles registration; some competitive events require regional qualification and advance testing or uploads.",
+    "location": "Hyatt Regency / Century II, Wichita, Kansas",
+    "dateLabel": "March 1–2, 2027",
+    "endDate": "2027-03-02",
+    "timeLabel": "Check-in March 1 at 8 a.m.; anticipated close March 2 at 4 p.m. Calendar does not specify timezone.",
+    "deadlineLabel": "Chapter registration scheduled December 1–18, 2026; closes at 11:59 p.m., timezone not stated. Your school may set an earlier deadline.",
+    "deadlineDate": "2026-12-18",
+    "cost": "$65 student-member registration in the 2026–27 calendar; ask your advisor about travel, lodging and other chapter costs.",
+    "note": "Attendance and competition participation are arranged through your chapter, not automatic with membership.",
+    "nextStep": "Talk with your HOSA advisor now about events, qualification and your chapter’s plans. Check the official calendar together before the December registration window.",
+    "ctaLabel": "Kansas HOSA State Leadership Conference details",
+    "sourceUrl": "https://www.kansashosa.org/state-leadership-conference",
+    "sourceLabel": "Kansas HOSA conference guide and 2026–27 calendar",
+    "additionalSources": [
+      "https://www.kansashosa.org/calendars"
+    ],
+    "careerIds": [
+      "registerednurse",
+      "phlebotomist"
+    ],
+    "nextStepUrl": "https://www.kansashosa.org/state-leadership-conference",
+    "participation": "Kansas HOSA members affiliated for the current school year participate through their chapters. Work with your advisor on registration and event preparation; some competitions involve regional qualification, testing or advance uploads. Student registration is $65, with travel and lodging planned through your chapter.",
+    "organizerTiming": "Organized by Kansas HOSA at the Hyatt Regency / Century II in Wichita, March 1–2, 2027. Chapter registration is scheduled for December 1–18, 2026; check your advisor’s school deadline and the official calendar."
+  },
+  {
+    "checkedAt": "2026-10-31",
+    "startAt": null,
+    "endAt": null,
+    "deadlineAt": null,
+    "timezone": null,
+    "availability": "watchlist",
+    "formatKey": "in-person",
+    "format": "In person",
+    "careerContext": "Explore these related roles and consider which parts of their work interest you.",
+    "id": "kansas-hosa-fall-2026",
+    "title": "Kansas HOSA Fall Leadership Conference",
+    "type": "Conference",
+    "region": "Manhattan, Kansas",
+    "summary": "HOSA members get to explore healthcare through hands-on learning sessions, career activities and leadership development with their chapters.",
+    "learn": [
+      "Practice healthcare-related skills in educational sessions.",
+      "Build chapter teamwork and prepare for future competitive events; this conference does not hold official competitions."
+    ],
+    "eligibility": "For current-year affiliated HOSA members attending through their chapter. Chapter advisors register students; any invited-guest arrangements require organizer approval.",
+    "location": "Kansas State University Student Union, Manhattan, Kansas",
+    "dateLabel": "November 5, 2026",
+    "endDate": "2026-11-05",
+    "deadlineDate": "2026-10-21",
+    "timeLabel": "8 a.m. check-in; 9 a.m.–3:30 p.m. program. Calendar does not specify timezone.",
+    "deadlineLabel": "Chapter registration closed October 21, 2026",
+    "cost": "$40 student-member registration in the 2026–27 calendar; additional travel costs may apply.",
+    "note": "Registration is closed. Students already registered should coordinate attendance with their chapter advisor.",
+    "nextStep": "If your chapter registered you, ask your advisor about the schedule and travel arrangements.",
+    "ctaLabel": "Kansas HOSA Fall Leadership Conference details",
+    "sourceUrl": "https://www.kansashosa.org/fall-leadership-conference",
+    "sourceLabel": "Kansas HOSA conference guide and 2026–27 calendar",
+    "additionalSources": [
+      "https://www.kansashosa.org/calendars"
+    ],
+    "careerIds": [
+      "registerednurse",
+      "pharmacytechnician"
+    ],
+    "nextStepUrl": "https://www.kansashosa.org/fall-leadership-conference",
+    "participation": "Current-year HOSA members attend with their chapters. Student registration is $40. Registration closed October 21; students already registered can work with their advisor on the schedule and travel plans.",
+    "organizerTiming": "Organized by Kansas HOSA at Kansas State University’s Student Union in Manhattan on November 5, 2026. Check-in begins at 8 a.m., with the program from 9 a.m. to 3:30 p.m.; confirm local timing with your advisor."
+  },
+  {
+    "checkedAt": "2026-10-31",
+    "startAt": null,
+    "endAt": null,
+    "deadlineAt": null,
+    "timezone": null,
+    "availability": "watchlist",
+    "formatKey": "in-person",
+    "format": "In person",
+    "careerContext": "Explore these related roles and consider which parts of their work interest you.",
+    "id": "umkc-pharmacy-camp-2027",
+    "title": "UMKC Pharmacy Camp — Kansas City",
+    "type": "Hands-on exploration",
+    "region": "Kansas City, Missouri",
+    "summary": "Try supervised pharmacy activities and meet pharmacy students, faculty and practicing pharmacists during a one-day campus experience.",
+    "learn": [
+      "Explore compounding activities in a supervised learning setting.",
+      "Ask pharmacists about community practice and clinical specialties."
+    ],
+    "eligibility": "Students who have completed grade 9 or higher by camp.",
+    "location": "UMKC downtown Health Sciences campus, Kansas City, Missouri",
+    "dateLabel": "June 25, 2027 — tentative",
+    "endDate": "2027-06-25",
+    "timeLabel": "Approximately 8 a.m.–4 p.m.; timezone not explicitly stated",
+    "deadlineLabel": "No deadline posted. Organizer says registration will go live in January.",
+    "cost": "$40 per camper; limited high-school fee waivers are mentioned.",
+    "note": "The interest-notification form is not camp registration. This is career exploration, not pharmacy certification.",
+    "nextStep": "Review the tentative plans with a parent or counselor. Return to the official page for confirmed dates and registration in January.",
+    "ctaLabel": "Check pharmacy camp updates",
+    "sourceUrl": "https://pharmacy.umkc.edu/news-and-events/pharmacy-camp.php",
+    "sourceLabel": "UMKC School of Pharmacy",
+    "careerIds": [
+      "pharmacist",
+      "pharmacytechnician"
+    ],
+    "nextStepUrl": "https://pharmacy.umkc.edu/news-and-events/pharmacy-camp.php",
+    "participation": "Students who have completed grade 9 or higher can try supervised compounding activities and ask pharmacists about community practice and clinical specialties. Camp costs $40, with limited high-school fee waivers.",
+    "organizerTiming": "Organized by the UMKC School of Pharmacy at its Kansas City, Missouri Health Sciences campus. June 25, 2027 is the tentative date; registration is planned for January."
+  },
+  {
+    "checkedAt": "2026-10-31",
+    "startAt": null,
+    "endAt": null,
+    "deadlineAt": null,
+    "timezone": null,
+    "availability": "watchlist",
+    "formatKey": "in-person",
+    "format": "In person",
+    "careerContext": "Explore these related roles and consider which parts of their work interest you.",
+    "id": "childrens-mercy-summer-volunteer",
+    "title": "Children’s Mercy high-school summer volunteering",
+    "type": "Volunteering",
+    "region": "Kansas City area",
+    "summary": "Help create a welcoming hospital experience through guest hospitality and activities for patients and families.",
+    "learn": [
+      "Support families through assigned hospitality or waiting-room activities.",
+      "Practice communication and reliability while seeing how a children’s hospital supports care."
+    ],
+    "eligibility": "The current page says students must be at least 16 by June 1, 2027. Positions are limited; confirm the full 2027 requirements when applications are posted.",
+    "location": "Children’s Mercy hospital locations in the Kansas City area; placement depends on program assignment",
+    "dateLabel": "Summer 2027; exact dates not yet posted",
+    "timeLabel": "Schedule and commitment to be confirmed for the next cycle",
+    "deadlineLabel": "2026 applications are closed. Organizer asks students to check back in spring 2027.",
+    "cost": "Not stated on the verified program page",
+    "note": "These are support activities, not clinical training. No year-round high-school volunteer opportunities are currently listed.",
+    "nextStep": "Check the official page in spring 2027 with a parent or counselor. Review the required commitment and placement options before applying.",
+    "ctaLabel": "View high-school volunteer information",
+    "sourceUrl": "https://www.childrensmercy.org/ways-to-give/volunteer-at-the-hospital/high-school-student-volunteer/",
+    "sourceLabel": "Children’s Mercy Kansas City",
+    "careerIds": [
+      "registerednurse",
+      "healthcareadministrator"
+    ],
+    "nextStepUrl": "https://www.childrensmercy.org/ways-to-give/volunteer-at-the-hospital/high-school-student-volunteer/",
+    "participation": "Students at least 16 by June 1, 2027 can explore summer hospitality and support assignments at Children’s Mercy. Review the program with a parent or counselor and think about how a regular volunteer commitment could fit your summer.",
+    "organizerTiming": "Organized by Children’s Mercy in the Kansas City area. Check back in spring 2027 for the next summer application cycle and dates; the 2026 application cycle is closed."
+  },
+  {
+    "checkedAt": "2026-10-31",
+    "startAt": null,
+    "endAt": null,
+    "deadlineAt": null,
+    "timezone": null,
+    "availability": "on-demand",
+    "formatKey": "virtual",
+    "format": "Virtual / classroom resources",
+    "careerContext": "Explore these related roles and consider which parts of their work interest you.",
+    "id": "cdc-nerd-academy",
+    "title": "CDC NERD Academy: investigate an outbreak",
+    "type": "Workshop / learning activity",
+    "region": "Online",
+    "summary": "Use a fictional outbreak to explore how public-health teams investigate disease. CDC’s classroom materials combine videos, data activities and career spotlights.",
+    "learn": [
+      "Explore how investigators use evidence to understand disease spread.",
+      "Try a module with your teacher, then connect its public-health tasks to careers in the library."
+    ],
+    "eligibility": "Designed for grades 6–12. Activities are intended for teacher-led learning; public videos and materials can help you explore independently.",
+    "location": "Online; usable in a classroom or school group",
+    "dateLabel": "On-demand materials",
+    "timeLabel": "Eight modules; choose a module or a series with your teacher",
+    "deadlineLabel": "No application deadline",
+    "cost": "Public downloadable materials; no participation fee listed",
+    "note": "This is a learning resource, not an internship, clinical placement or certification.",
+    "nextStep": "Explore the official module overview, then ask a science or health teacher about using an activity with your class.",
+    "ctaLabel": "Explore CDC NERD Academy",
+    "sourceUrl": "https://www.cdc.gov/nerd-academy/about/index.html",
+    "sourceLabel": "Centers for Disease Control and Prevention",
+    "careerIds": [
+      "epidemiologist",
+      "medicallaboratoryscientist"
+    ],
+    "nextStepUrl": "https://www.cdc.gov/nerd-academy/about/index.html",
+    "participation": "Designed for grades 6–12, these eight modules combine videos, data activities and career spotlights. Explore the resources, then ask a science or health teacher about trying an outbreak investigation with your class.",
+    "organizerTiming": "Created by the Centers for Disease Control and Prevention. These classroom learning resources are available on demand."
+  },
+  {
+    "id": "university-health-pathways-nursing-2027",
+    "title": "Pathways to Nursing in Kansas City",
+    "summary": "Explore nursing through mentorship, education and hospital shadowing with University Health.",
+    "format": "In person",
+    "location": "University Health Truman Medical Center, Kansas City, Missouri",
+    "status": "Applications closed December 11, 2026",
+    "dateLabel": "January–March 2027",
+    "timeLabel": "One Saturday each month, 9 a.m.–3:30 p.m.",
+    "eligibility": "High-school students in grades 9–12. Places are limited.",
+    "deadlineLabel": "Applications closed December 11, 2026",
+    "deadlineDate": "2026-12-11",
+    "cost": "Not stated",
+    "sourceUrl": "https://www.universityhealthkc.org/education/nursing-programs/pathways-to-nursing/",
+    "sourceLabel": "University Health",
+    "checkedAt": "2026-12-16",
+    "startAt": null,
+    "endAt": null,
+    "deadlineAt": null,
+    "timezone": null,
+    "careerIds": [
+      "registerednurse"
+    ],
+    "type": "Career exploration",
+    "formatKey": "in-person",
+    "region": "Kansas City, Missouri",
+    "availability": "closed",
+    "learn": [
+      "Explore the hospital environment and different nursing roles.",
+      "Connect with mentors as you consider a future in healthcare."
+    ],
+    "nextStep": "See the organizer’s page for program information.",
+    "ctaLabel": "View program details",
+    "nextStepUrl": "https://www.universityhealthkc.org/education/nursing-programs/pathways-to-nursing/",
+    "careerContext": "Use the Registered Nurse profile to explore how nursing interests connect to daily work.",
+    "participation": "Applications closed December 11. The 2027 program was open to students in grades 9–12, with limited places.",
+    "organizerTiming": "University Health hosts three sessions from January through March 2027: one Saturday each month, 9 a.m.–3:30 p.m. Check the provider for exact Saturday dates.",
+    "registrationVerified": false
+  },
+  {
+    "id": "pitt-state-explore-sports-medicine-2027",
+    "title": "Explore Sports Medicine at Pitt State",
+    "type": "Hands-on exploration",
+    "region": "Pittsburg, Kansas",
+    "summary": "Meet sports medicine professionals and try hands-on rotations to see how different roles support athletes.",
+    "format": "In person",
+    "formatKey": "in-person",
+    "location": "Pittsburg State University Student Rec Center, 2001 S. Rouse, Pittsburg, Kansas",
+    "dateLabel": "February 23, 2027",
+    "timeLabel": "8 a.m.–4 p.m. Central",
+    "startAt": "2027-02-23T08:00:00-06:00",
+    "endAt": "2027-02-23T16:00:00-06:00",
+    "endDate": "2027-02-23",
+    "timezone": "America/Chicago",
+    "eligibility": "High school juniors and seniors are eligible.",
+    "availability": "watchlist",
+    "deadlineAt": null,
+    "deadlineLabel": "Registration details are coming.",
+    "cost": "Not stated; lunch is included.",
+    "learn": [
+      "Try hands-on rotations and hear from professionals in sports medicine.",
+      "Compare careers in athletic training, physical therapy, exercise physiology, and strength and conditioning."
+    ],
+    "participation": "High school juniors and seniors can attend. Lunch is included. Registration details are coming.",
+    "organizerTiming": "Pittsburg State University and Freeman Orthopedics and Sports Medicine host this event on Tuesday, February 23, 2027, from 8 a.m. to 4 p.m. Central at the Student Rec Center, 2001 S. Rouse, Pittsburg, Kansas.",
+    "careerContext": "Compare these careers to see how their approaches to movement, training and injury recovery differ.",
+    "careerIds": [
+      "athletictrainer",
+      "physicaltherapist",
+      "exercisephysiologist"
+    ],
+    "checkedAt": "2026-12-09",
+    "sourceUrl": "https://events.pittstate.edu/event/explore-sports-medicine",
+    "sourceLabel": "Pittsburg State University",
+    "nextStep": "Check the official event page for registration details.",
+    "nextStepUrl": "https://events.pittstate.edu/event/explore-sports-medicine",
+    "ctaLabel": "Check event and registration updates"
+  },
+  {
+    "checkedAt": "2026-12-09",
+    "deadlineAt": null,
+    "endAt": null,
+    "id": "ku-athletic-training-info-jan-2027",
+    "title": "KU Athletic Training Information Session",
+    "summary": "Learn what athletic trainers do and how students prepare for KU’s graduate athletic training program.",
+    "type": "Career exploration",
+    "region": "Kansas / online",
+    "format": "Virtual",
+    "formatKey": "virtual",
+    "sourceUrl": "https://calendar.ku.edu/event/master-of-science-in-athletic-training-info-session",
+    "sourceLabel": "University of Kansas",
+    "availability": "open",
+    "registrationVerified": true,
+    "endDate": "2027-01-27",
+    "timezone": "America/Chicago",
+    "learn": [
+      "Find out how athletic trainers help patients with injury prevention and recovery.",
+      "Ask what classes and experiences can prepare you for the profession."
+    ],
+    "participation": "The sign-up form includes high school students. This is an information session, not admission to the program.",
+    "organizerTiming": "Wednesday, January 27, 2027, at 6:30 p.m. Central, online. KU does not list an end time.",
+    "nextStepUrl": "https://calendar.ku.edu/event/master-of-science-in-athletic-training-info-session",
+    "ctaLabel": "See session details and registration",
+    "careerContext": "Athletic trainers work in sports and other settings; look at what their training involves.",
+    "careerIds": [
+      "athletictrainer"
+    ]
+  },
+  {
+    "checkedAt": "2026-12-09",
+    "deadlineAt": null,
+    "startAt": null,
+    "endAt": null,
+    "id": "salina-tech-dental-hygiene-fall-2027",
+    "title": "Salina Tech Dental Hygiene: Fall 2027 Application",
+    "summary": "Review the application process for the Dental Hygiene associate degree in Salina.",
+    "type": "College application",
+    "region": "Salina",
+    "format": "In person",
+    "formatKey": "in-person",
+    "sourceUrl": "https://salinatech.edu/dental-hygiene/",
+    "sourceLabel": "Salina Area Technical College",
+    "availability": "watchlist",
+    "deadlineDate": "2027-01-15",
+    "deadlineLabel": "Complete packet due January 15, 2027",
+    "learn": [
+      "Review which prerequisite courses must be completed or in progress.",
+      "Plan for 12 total observation hours with three hygienists at three different non-pediatric offices and the nursing-level TEAS."
+    ],
+    "participation": "This deadline is for Fall 2027 applicants who can meet the program requirements. High school students exploring the field can use the checklist to plan ahead.",
+    "organizerTiming": "The complete application packet must be received by January 15, 2027.",
+    "nextStepUrl": "https://salinatech.edu/dental-hygiene/",
+    "ctaLabel": "View admissions requirements",
+    "careerContext": "Dental hygienists combine patient education with preventive oral care.",
+    "careerIds": [
+      "dentalhygienist"
+    ]
+  },
+  {
+    "checkedAt": "2026-12-09",
+    "deadlineAt": null,
+    "startAt": null,
+    "endAt": null,
+    "id": "ku-health-system-paid-pca-march-2027",
+    "title": "Paid Patient Care Assistant Training at KU Health System",
+    "summary": "A paid six-month program introduces patient care assistant work in inpatient units at Bell Hospital in Kansas City, Kansas.",
+    "type": "Paid training",
+    "region": "Kansas City, Kansas",
+    "format": "In person",
+    "formatKey": "in-person",
+    "sourceUrl": "https://jobs.kansashealthsystem.com/en/job/kansas-city/patient-care-assistant-cna-training-program-acute-inpatient-units-march-2027-cohort/38901/104311639312",
+    "sourceLabel": "The University of Kansas Health System",
+    "availability": "open",
+    "registrationVerified": true,
+    "deadlineDate": "2027-01-08",
+    "deadlineLabel": "Apply by January 8, 2027",
+    "learn": [
+      "Learn how patient care assistants support nursing teams.",
+      "Check the required daytime classes and hospital shifts before applying."
+    ],
+    "participation": "The posting accepts high school graduates, GED holders and current high school or GED students. No CNA is needed to start. Check whether required hours work with your school schedule.",
+    "organizerTiming": "Applications are due January 8, 2027. The cohort starts March 29, 2027, in Kansas City, Kansas.",
+    "nextStepUrl": "https://jobs.kansashealthsystem.com/en/job/kansas-city/patient-care-assistant-cna-training-program-acute-inpatient-units-march-2027-cohort/38901/104311639312",
+    "ctaLabel": "Read the posting and apply",
+    "careerContext": "Compare the posting with CNA and registered nurse duties. Job titles and training requirements can vary by employer.",
+    "careerIds": [
+      "certifiednursingassistant",
+      "registerednurse"
+    ]
+  },
+  {
+    "checkedAt": "2026-12-09",
+    "deadlineAt": null,
+    "startAt": null,
+    "endAt": null,
+    "id": "hutch-regional-job-shadow",
+    "title": "Job Shadow at Hutchinson Regional Medical Center",
+    "summary": "Observe a healthcare professional to learn how a hospital role works in practice.",
+    "type": "Observation",
+    "region": "Hutchinson, Kansas",
+    "format": "In person",
+    "formatKey": "in-person",
+    "sourceUrl": "https://www.hutchregional.com/medical-center/education-center/students/",
+    "sourceLabel": "Hutchinson Regional Medical Center",
+    "availability": "check",
+    "learn": [
+      "See what the professional does and how the department works with other teams.",
+      "Prepare a few questions about training and the day-to-day work."
+    ],
+    "participation": "For enrolled high school or college students age 16 or older. A parent or guardian must sign for minors. Placement depends on department availability.",
+    "organizerTiming": "Follow the hospital’s instructions to submit the agreement at least 48 business hours before the observation.",
+    "nextStepUrl": "https://www.hutchregional.com/medical-center/education-center/students/",
+    "ctaLabel": "View the hospital’s job-shadow instructions",
+    "careerContext": "Observation can help you compare a professional’s responsibilities with what you read in a career profile.",
+    "careerIds": []
+  },
+  {
+    "checkedAt": "2026-12-16",
+    "startAt": null,
+    "endAt": null,
+    "deadlineAt": null,
+    "format": "In person",
+    "formatKey": "in-person",
+    "region": "Kansas",
+    "id": "lindsborg-cna-summer-2027",
+    "title": "Sponsored Summer CNA Training in Lindsborg",
+    "summary": "Train as a certified nursing assistant through Lindsborg Community Hospital, Bethany Village and Hutchinson Community College.",
+    "location": "Lindsborg and McPherson, Kansas",
+    "type": "Career training",
+    "sourceLabel": "Lindsborg Community Hospital",
+    "sourceUrl": "https://lindsborghospital.org/services/cna-classes/",
+    "availability": "open",
+    "registrationVerified": true,
+    "status": "Applications open",
+    "deadlineDate": "2027-03-31",
+    "deadlineLabel": "Apply by March 31, 2027",
+    "cost": "Tuition, books, fees and meals covered",
+    "learn": [
+      "Learn how nursing assistants help residents with daily care.",
+      "Build skills in class and clinical practice at Bethany Village."
+    ],
+    "participation": "Admission is competitive. High school applicants must include a form signed by their principal. Check age, grade and credit requirements with the program before applying.",
+    "organizerTiming": "Applications are due March 31, 2027. Four sessions run from May through July. Check the full weekday schedules and travel requirements before ranking sessions.",
+    "nextStep": "Review the program details and attach the High School Verification Form if it applies to you.",
+    "nextStepUrl": "https://lindsborghospital.org/documents/184/2027-Summer_CNA_Application.pdf",
+    "ctaLabel": "View the 2027 application",
+    "careerContext": "This is a way to explore direct care in a long-term care setting.",
+    "careerIds": []
+  },
+  {
+    "checkedAt": "2026-12-16",
+    "startAt": null,
+    "endAt": null,
+    "deadlineAt": null,
+    "format": "In person",
+    "formatKey": "in-person",
+    "region": "Kansas",
+    "id": "ku-pharmacy-camp-2027",
+    "title": "KU Pharmacy Summer Camp",
+    "summary": "Explore what pharmacists do through hands-on activities with KU pharmacy students and faculty.",
+    "location": "Lawrence and Wichita, Kansas",
+    "type": "Career exploration",
+    "sourceLabel": "University of Kansas School of Pharmacy",
+    "sourceUrl": "https://pharmacy-summercamp.ku.edu/",
+    "availability": "watchlist",
+    "registrationVerified": false,
+    "status": "Registration to be announced",
+    "learn": [
+      "See how pharmacists use science and communicate with patients.",
+      "Ask pharmacy students what their training involves."
+    ],
+    "participation": "KU describes the camp as for high school students and incoming college freshmen. Registration has not opened; check KU for eligibility and cost when it does.",
+    "organizerTiming": "Day camps: June 8 or 10 in Lawrence and July 20 or 22 in Wichita. Lawrence overnight sessions: June 16–18 or June 23–25, 2027.",
+    "nextStep": "Check the camp site for registration updates.",
+    "nextStepUrl": "https://pharmacy-summercamp.ku.edu/",
+    "ctaLabel": "View dates and registration updates",
+    "careerContext": "This camp explores the pharmacist role.",
+    "careerIds": [
+      "pharmacist"
+    ]
+  }
+];
+
+export const healthcareNews = [
+  {
+    "id": "who-financial-protection-2026",
+    "title": "WHO puts the cost of getting care in focus",
+    "publishedAt": "2026-12-12",
+    "sourceLabel": "World Health Organization",
+    "sourceUrl": "https://www.who.int/campaigns/universal-health-coverage-day/2026",
+    "evidenceStage": "Global health campaign",
+    "summary": "On Universal Health Coverage Day, WHO called on governments to help people get needed care without facing unaffordable bills.",
+    "whyItMatters": "A clinic can be nearby and still be out of reach if people cannot afford a visit or do not know what help is available.",
+    "careerConnection": "Patient navigators can help people arrange appointments and find financial or social support. Their work can help patients get through the system, but it does not change what a health plan covers.",
+    "studentQuestion": "What could a patient navigator do for someone who is unsure how they will pay for a follow-up visit?",
+    "activity": "Name one barrier a navigator could help a patient address and one that would need a policy change.",
+    "careerIds": [],
+    "topics": [
+      "Global health",
+      "Access to care"
+    ],
+    "checkedAt": "2026-12-16",
+    "featured": false
+  },
+  {
+    "id": "hrsa-nursing-projections-2039",
+    "title": "Federal projections show a wider nursing gap outside metro areas",
+    "publishedAt": "2026-12-07",
+    "sourceLabel": "Health Resources and Services Administration",
+    "sourceUrl": "https://www.hrsa.gov/about/news/press-releases/new-data-health-workforce",
+    "evidenceStage": "Federal workforce projections",
+    "summary": "New federal estimates project enough registered nurses to meet 89% of demand in nonmetro areas in 2039, compared with 99% in metro areas. These are projections, not current job counts.",
+    "whyItMatters": "A national average can hide local differences. Planners can use these estimates to consider where to expand training or recruit nurses.",
+    "careerConnection": "Compare the Registered Nurse role across settings such as a small community hospital and a large medical center.",
+    "studentQuestion": "Why might a national nursing estimate miss what happens in a small community?",
+    "activity": "Compare the two projected figures. Identify one local data source you would check before drawing a conclusion about where nurses are needed.",
+    "careerIds": [
+      "registerednurse"
+    ],
+    "topics": [
+      "Health workforce",
+      "United States"
+    ],
+    "checkedAt": "2026-12-16",
+    "featured": false
+  },
+  {
+    "id": "virginia-rural-health-apprenticeships-dec-2026",
+    "title": "Virginia expands paid healthcare apprenticeships in rural communities",
+    "publishedAt": "2026-12-08",
+    "sourceLabel": "Office of the Governor of Virginia",
+    "sourceUrl": "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1130885-en.html",
+    "evidenceStage": "State funding announcement; participant counts are projections",
+    "summary": "Virginia awarded nearly $4.7 million to seven organizations for healthcare training. The state projects 319 registered apprenticeship and 44 pre-apprenticeship placements. This is a Virginia program, not a Kansas opening.",
+    "whyItMatters": "Paid training can give people a way to earn while building skills and can help rural employers develop local staff.",
+    "careerConnection": "The projects include work in emergency services, senior care and community health.",
+    "studentQuestion": "What would you want to know about a paid apprenticeship before choosing it over another training route?",
+    "activity": "Compare a local training program with an apprenticeship. Look for pay, classroom time and what qualification each leads to.",
+    "careerIds": [
+      "emergencymedicaltechnician",
+      "communityhealthworker"
+    ],
+    "topics": [
+      "Education & training",
+      "Health workforce"
+    ],
+    "featured": false,
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "adventhealth-shawnee-mission-simulation-dec-2026",
+    "title": "Kansas nurses practice complex care in an expanded simulation center",
+    "publishedAt": "2026-12-04",
+    "sourceLabel": "Kansas Hospital Association",
+    "sourceUrl": "https://www.kha-net.org/communications/currentreportarticles/adventhealth-shawnee-mission-strengthens-nursing-workforce-through-simulation-training_179565.aspx",
+    "evidenceStage": "Hospital workforce training reported by the Kansas Hospital Association",
+    "summary": "AdventHealth Shawnee Mission secured more than $1 million in grants and philanthropic support to expand its simulation center. Nurses use simulators to practice scenarios involving childbirth, newborns and older adults.",
+    "whyItMatters": "Practice continues after nursing school. The hospital uses simulation in orientation and nurse residency so nurses can rehearse unfamiliar situations and review what happened afterward.",
+    "careerConnection": "Nurses practice clinical decisions and teamwork. Simulation technicians can help set up equipment and run practice sessions.",
+    "studentQuestion": "What could a team learn from practicing the same scenario twice?",
+    "activity": "Compare the Registered Nurse and Clinical Simulator Technician profiles. Identify one responsibility each could have during a simulation.",
+    "careerIds": [
+      "registerednurse",
+      "clinicalsimulatortechnician"
+    ],
+    "topics": [
+      "Kansas",
+      "Education & training",
+      "Health workforce"
+    ],
+    "featured": true,
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "nih-endometriosis-genetics-2026",
+    "title": "DNA research points to new clues about endometriosis",
+    "publishedAt": "2026-11-20",
+    "sourceLabel": "National Institutes of Health",
+    "sourceUrl": "https://www.nih.gov/news-events/news-releases/large-nih-supported-study-identifies-key-underlying-pathways-endometriosis",
+    "checkedAt": "2026-11-23",
+    "evidenceStage": "Genetic association study; no new test or treatment established",
+    "summary": "An international study using data from more than a million people found 58 DNA regions associated with endometriosis. The findings guide further research and do not establish a new test or treatment.",
+    "whyItMatters": "The results give scientists more places to look as they study how endometriosis develops. A genetic association does not by itself explain what causes the condition.",
+    "careerConnection": "Epidemiologists look for patterns across populations, while medical laboratory scientists use lab methods that help clinicians and researchers investigate disease.",
+    "studentQuestion": "Why is finding an association different from finding a cause?",
+    "activity": "Write one question this study helps answer and one that would need a different kind of study.",
+    "careerIds": [
+      "epidemiologist",
+      "medicallaboratoryscientist"
+    ],
+    "topics": [
+      "Clinical research",
+      "Genetics"
+    ],
+    "featured": false
+  },
+  {
+    "id": "who-health-worker-recruitment-2026",
+    "title": "How countries can recruit health workers responsibly",
+    "publishedAt": "2026-11-18",
+    "sourceLabel": "World Health Organization",
+    "sourceUrl": "https://www.who.int/news/item/18-11-2026-who-publishes-second-edition-of-the-global-code-of-practice-on-the-international-recruitment-of-health-personnel",
+    "checkedAt": "2026-11-23",
+    "evidenceStage": "Updated voluntary guidance; not a binding rule",
+    "summary": "The World Health Organization updated its voluntary guidance on recruiting health workers across borders. The new edition includes care workers and encourages countries to invest together in training and retaining staff.",
+    "whyItMatters": "International hiring can help fill vacancies. The guidance asks countries to consider how recruiting workers affects staffing in both the country they come from and the country where they go to work.",
+    "careerConnection": "Healthcare administrators help plan staffing and training. Nurses can help identify what supports safe staffing and makes workplaces easier to stay in.",
+    "studentQuestion": "How could two countries work together so international recruitment supports patients and workers in both places?",
+    "activity": "List one staffing goal for each country and one training investment that could help both.",
+    "careerIds": [
+      "healthcareadministrator",
+      "registerednurse"
+    ],
+    "topics": [
+      "Public health",
+      "Health workforce"
+    ],
+    "featured": false
+  },
+  {
+    "id": "aamc-ai-medical-education-2026",
+    "title": "What should future doctors learn about AI?",
+    "publishedAt": "2026-11-07",
+    "sourceLabel": "Association of American Medical Colleges",
+    "sourceUrl": "https://www.aamc.org/learn-network/learn-serve-lead/ai-takes-bigger-role-medical-care-what-should-medical-students-learn",
+    "checkedAt": "2026-11-08",
+    "evidenceStage": "Medical-education discussion; expert perspectives",
+    "summary": "Medical educators at an AAMC meeting discussed how AI is changing training. They emphasized clinical judgment, human interaction and understanding the limits of AI, while considering tools such as AI tutors.",
+    "whyItMatters": "Learning to use a tool also means learning when to question it. Future clinicians need practice evaluating information and solving problems independently.",
+    "careerConnection": "Physicians and health-information professionals bring different perspectives to the responsible use of technology in care.",
+    "studentQuestion": "What should a student check before trusting an AI-generated explanation of a health topic?",
+    "activity": "Make a three-question checklist for evaluating an AI answer. Compare the Physician and Medical Information Technologist profiles to find skills that support careful decisions.",
+    "careerIds": [
+      "physicianmddo",
+      "medicalinformationtechnologist"
+    ],
+    "topics": [
+      "Technology",
+      "Education"
+    ],
+    "featured": false
+  },
+  {
+    "id": "nih-mobile-integrated-care-2026",
+    "title": "Mobile clinics test a different way to connect people with care",
+    "publishedAt": "2026-11-04",
+    "sourceLabel": "National Institutes of Health",
+    "sourceUrl": "https://www.nih.gov/news-events/news-releases/integrated-health-service-delivery-through-medical-mobile-units-helped-reduce-deaths-among-individuals-risk-hiv-who-also-inject-drugs",
+    "checkedAt": "2026-11-08",
+    "evidenceStage": "Randomized clinical trial; mortality finding needs replication",
+    "summary": "A 409-person trial tested mobile units offering integrated care and peer navigation for people who inject drugs and face HIV risk. The mobile-care group had lower mortality than a group receiving help accessing existing services. Medication-use outcomes did not differ between groups.",
+    "whyItMatters": "Where and how care is offered can affect access. NIH cautions that the mortality finding needs replication, so this study supports further investigation rather than a settled conclusion.",
+    "careerConnection": "Registered nurses, social workers and epidemiologists can contribute to community care, care coordination and evaluation of health programs.",
+    "studentQuestion": "Why should researchers measure several outcomes, even when one result looks promising?",
+    "activity": "List two barriers that could make a clinic difficult to reach. Compare the linked careers and identify a different way each could support access.",
+    "careerIds": [
+      "registerednurse",
+      "socialworker",
+      "epidemiologist"
+    ],
+    "topics": [
+      "Public health",
+      "Clinical research"
+    ],
+    "featured": false
+  },
+  {
+    "id": "ku-adaptive-fitness-2026",
+    "title": "Kansas researchers will test an accessible fitness program",
+    "publishedAt": "2026-10-26",
+    "sourceLabel": "University of Kansas",
+    "sourceUrl": "https://news.ku.edu/news/article/researchers-land-grant-to-test-effectiveness-sustainability-of-fitness-program-for-individuals-with-disabilities",
+    "checkedAt": "2026-10-31",
+    "evidenceStage": "Planned study; results not yet reported",
+    "summary": "A KU-led team will compare adapted fitness with health education for 120 adults with mobility disabilities in the Kansas City area. The planned study tracks physical function and longer-term participation, informed by people with lived experience of disability.",
+    "careerConnection": "Exercise physiology, physical therapy and research coordination offer different ways to improve access to activity.",
+    "studentQuestion": "How could researchers measure both physical function and whether a program fits daily life?",
+    "careerIds": [
+      "exercisephysiologist",
+      "physicaltherapist",
+      "clinicaltrialsresearchcoordinator"
+    ],
+    "topics": [
+      "Rehabilitation",
+      "Kansas"
+    ],
+    "whyItMatters": "A program can be effective in a study yet difficult to keep using. This trial will examine both physical function and longer-term participation, with input from people with disabilities.",
+    "activity": "Compare the Physical Therapist and Clinical Trials Research Coordinator profiles. Which tasks support participants, and which help test whether a program works?",
+    "featured": false
+  },
+  {
+    "id": "nih-lung-organoids-2026",
+    "title": "Tiny lung models help scientists study immune defenses",
+    "publishedAt": "2026-10-07",
+    "sourceLabel": "National Institutes of Health",
+    "sourceUrl": "https://www.nih.gov/news-events/news-releases/human-lung-organoids-built-immune-system-could-transform-respiratory-disease-research",
+    "checkedAt": "2026-10-31",
+    "evidenceStage": "Laboratory research using human tissue",
+    "summary": "Stanford researchers developed small lung-tissue models that retained working immune cells for months. The models responded to a virus in the lab, offering a way to investigate lung defenses. These are laboratory models, not a new treatment.",
+    "careerConnection": "Laboratory researchers plan experiments and investigate how cells and microorganisms interact.",
+    "studentQuestion": "What might a tissue model miss about a whole person?",
+    "careerIds": [
+      "researchscientist",
+      "microbiologist"
+    ],
+    "topics": [
+      "Laboratory science"
+    ],
+    "whyItMatters": "Studying immune cells inside human tissue models could help researchers investigate local lung defenses. A model cannot show every response of a whole person.",
+    "activity": "Sketch two columns: what a lung model could reveal and what would still need study in people. Find a laboratory task in the Research Scientist profile.",
+    "featured": false
+  },
+  {
+    "id": "ku-infectious-disease-center-2026",
+    "title": "Kansas researchers study antibiotic resistance",
+    "publishedAt": "2026-09-25",
+    "sourceLabel": "University of Kansas",
+    "sourceUrl": "https://news.ku.edu/news/article/ku-receives-5-point-8-million-nih-phase-3-cobre-funding-for-chemical-biology-of-infectious-disease-center",
+    "checkedAt": "2026-10-31",
+    "evidenceStage": "Research-center funding announcement",
+    "summary": "A $5.8 million NIH award supports a KU center connecting researchers at KU, KU Medical Center, Kansas State, Wichita State and other partners. Biologists, chemists and engineers investigate infections and antibiotic resistance. The award supports research, not an approved antibiotic.",
+    "careerConnection": "Microbiology and biochemistry connect the study of pathogens with the molecules and reactions involved in disease.",
+    "studentQuestion": "Why might a team need both bacterial science and chemical tools?",
+    "careerIds": [
+      "microbiologist",
+      "biochemist",
+      "researchscientist"
+    ],
+    "topics": [
+      "Laboratory science",
+      "Kansas"
+    ],
+    "whyItMatters": "Antibiotic resistance involves both the organisms that cause infection and the chemicals used against them. Shared tools and expertise can help teams investigate these connected problems.",
+    "activity": "Choose two linked careers. Give each person a different question to investigate about antibiotic resistance.",
+    "featured": false
+  },
+  {
+    "id": "nih-brain-interface-2026",
+    "title": "A brain interface pairs digital speech with gestures",
+    "publishedAt": "2026-09-14",
+    "sourceLabel": "National Institutes of Health",
+    "sourceUrl": "https://www.nih.gov/news-events/news-releases/neuroprosthesis-paralysis-enables-simultaneous-speech-body-language",
+    "checkedAt": "2026-10-31",
+    "evidenceStage": "Small proof-of-concept human study",
+    "summary": "A UCSF team studied brain signals from three people with paralysis. In two participants, an experimental system translated signals into speech and gestures through a digital avatar. The study used implanted sensors and a wired system; this is not widely available routine care.",
+    "careerConnection": "Biomedical engineering and speech-language pathology provide different perspectives on accessible communication; these links do not identify the study team.",
+    "studentQuestion": "Why does communication involve more than words?",
+    "careerIds": [
+      "biomedicalclinicalengineer",
+      "speechlanguagepathologist"
+    ],
+    "topics": [
+      "Technology",
+      "Rehabilitation"
+    ],
+    "whyItMatters": "Communication includes gestures as well as words. Combining them is a useful research goal, but this small study does not establish how well the system would work for a wider group.",
+    "activity": "List three things a communication device would need to do reliably in a classroom. Compare the engineering and communication-focused careers below.",
+    "featured": false
+  },
+  {
+    "id": "arpa-h-delphi-2026",
+    "title": "A research program aims to build smaller health sensors",
+    "publishedAt": "2026-03-10",
+    "sourceLabel": "Advanced Research Projects Agency for Health",
+    "sourceUrl": "https://arpa-h.gov/news-and-events/arpa-h-launches-program-supercharge-biosensor-device-development-next-generation",
+    "checkedAt": "2026-10-31",
+    "evidenceStage": "Research-program launch",
+    "summary": "ARPA-H launched Delphi to develop affordable sensors for biological signals such as hormones or inflammation markers. The program proposes reusable components. These are development goals, not evidence that devices are available, clinically validated or approved.",
+    "careerConnection": "Engineering, biochemistry and research careers offer complementary ways to understand biological signals and develop measurement tools.",
+    "studentQuestion": "What would need testing before trusting a new health sensor?",
+    "careerIds": [
+      "biomedicalclinicalengineer",
+      "biochemist",
+      "researchscientist"
+    ],
+    "topics": [
+      "Technology",
+      "Laboratory science"
+    ],
+    "whyItMatters": "Reusable sensor components could make new devices easier to develop. Researchers would still need to test accuracy, safety and usefulness before relying on them in care.",
+    "activity": "Design a three-item testing checklist for a proposed sensor. Which linked career could help with each test?",
+    "featured": false
+  },
+  {
+    "id": "who-timor-leste-trachoma-2026",
+    "title": "Timor-Leste eliminates trachoma as a public-health problem",
+    "publishedAt": "2026-09-03",
+    "sourceLabel": "World Health Organization",
+    "sourceUrl": "https://www.who.int/news/item/03-09-2026-who-validates-timor-leste-s-elimination-of-trachoma-as-a-public-health-problem",
+    "checkedAt": "2026-10-31",
+    "evidenceStage": "Validated public-health milestone; ongoing surveillance",
+    "summary": "WHO validated Timor-Leste’s elimination of trachoma as a public-health problem after years of investigations and surveys. Trachoma is an infectious eye disease that can cause blindness. The country will continue detecting and managing eye disease through its healthcare system.",
+    "whyItMatters": "A public-health milestone depends on evidence and continued care. Elimination as a public-health problem does not mean the disease has been eradicated everywhere or that monitoring can stop.",
+    "careerConnection": "Epidemiologists investigate patterns of disease, while eye-care professionals help protect vision. Their work shows how population health and individual care connect.",
+    "careerIds": [
+      "epidemiologist",
+      "optometrist"
+    ],
+    "topics": [
+      "International",
+      "Public health"
+    ],
+    "studentQuestion": "Why should a country keep monitoring a disease after reaching an elimination milestone?",
+    "activity": "Compare the Epidemiologist and Optometrist profiles. Identify one question each professional might ask when planning a community eye-health program.",
+    "featured": false
+  },
+  {
+    "id": "who-extreme-heat-health-framework-2026",
+    "title": "Tracking heat risks for pregnant women and children",
+    "publishedAt": "2026-10-21",
+    "sourceLabel": "World Health Organization",
+    "sourceUrl": "https://www.who.int/news/item/21-10-2026-new-global-framework-launched-to-track-increasing-health-risks-of-extreme-heat-for-pregnant-women--newborns-and-children",
+    "checkedAt": "2026-11-02",
+    "evidenceStage": "Public-health monitoring framework",
+    "summary": "WHO and partner organizations introduced a framework that connects heat-exposure data with health measures for pregnant women, newborns and children. It is intended to help countries monitor possible impacts and prepare responses.",
+    "careerConnection": "Epidemiologists study patterns across populations; registered nurses bring a patient-care perspective to understanding health needs. These are educational career connections.",
+    "studentQuestion": "Why would a health team need both temperature information and health measures?",
+    "careerIds": [
+      "epidemiologist",
+      "registerednurse"
+    ],
+    "topics": [
+      "Public health",
+      "International"
+    ],
+    "whyItMatters": "Looking at heat exposure alongside health measures can help teams identify signals that need investigation and plan support. A pattern in data is a starting point for questions, not proof of a cause.",
+    "activity": "Sketch two columns: heat-exposure information and health measures. Discuss what each could help a public-health team ask.",
+    "featured": false
+  },
+  {
+    "id": "nih-targeted-t-cell-trial-2026",
+    "title": "An early trial explores more targeted T-cell immunotherapy",
+    "publishedAt": "2026-10-23",
+    "sourceLabel": "National Institutes of Health",
+    "sourceUrl": "https://www.nih.gov/news-events/news-releases/precision-t-cell-therapy-stalls-treatment-resistant-cancers-clinical-trial",
+    "checkedAt": "2026-11-02",
+    "evidenceStage": "Phase 1 and initial phase 2 clinical trial",
+    "summary": "An early clinical trial tested a treatment designed to activate selected cancer-fighting T cells. Signs of benefit in some participants support further research; this is not an established cure or routine treatment.",
+    "careerConnection": "Clinical research coordinators and research scientists help organize studies and investigate questions about experimental treatments. These links offer educational career context.",
+    "studentQuestion": "What would researchers need to learn before an experimental treatment could become routine care?",
+    "careerIds": [
+      "clinicaltrialsresearchcoordinator",
+      "researchscientist"
+    ],
+    "topics": [
+      "Clinical research"
+    ],
+    "whyItMatters": "Early trials help researchers investigate safety and choose questions for further study. Initial findings do not establish how well a treatment will work for everyone or over time.",
+    "activity": "Compare the two linked careers. Identify one task that supports participants and another that helps researchers evaluate evidence.",
+    "featured": false
+  }
+];
+
+export const healthcareArticles = [
+  {
+    "id": "salina-cancer-care-team-registry-radiation",
+    "title": "Two jobs at one cancer center: cancer registrar and radiation therapist",
+    "sourceLabel": "Salina Regional Health Center: Cancer Registry",
+    "sourceUrl": "https://www.srhc.com/services/cancer-services/cancer-registry.php",
+    "evidenceStage": "Career feature · Salina, Kansas",
+    "summary": "At Salina’s Tammy Walker Cancer Center, radiation therapists work with patients during treatment. Cancer registrars pull key details from records and send them to the Kansas Cancer Registry. The center also describes follow-up letters and calls to patients or their doctors.",
+    "whyItMatters": "Registry data helps researchers study cancer care and what happens after treatment. The two jobs are a way to compare direct patient care with work centered on health information.",
+    "careerConnection": "Cancer Registrar is the job title. Oncology Data Specialist (ODS), formerly Certified Tumor Registrar (CTR), is the credential. Hutchinson Community College lists an associate degree pathway in cancer registry management; check program and certification requirements separately.",
+    "studentQuestion": "How does each role contribute to cancer care, and how might its contact with patients differ?",
+    "activity": "Open both career profiles. Describe what each role does with information and write one question you would ask someone who does that work.",
+    "careerIds": [
+      "cancerregistrar",
+      "radiationtherapist"
+    ],
+    "topics": [
+      "Career stories",
+      "Kansas",
+      "Health Informatics"
+    ],
+    "featured": false,
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "student-guide-first-healthcare-job-shadow",
+    "title": "How to prepare for your first healthcare job shadow",
+    "sourceLabel": "Hutchinson Regional Medical Center: Student Experiences",
+    "sourceUrl": "https://www.hutchregional.com/medical-center/education-center/students/",
+    "evidenceStage": "Student guide · Observation",
+    "summary": "Start with a role you want to see in action. If the experience is for course credit or part of a school internship, ask your instructor about placement and paperwork before submitting hospital forms. For independent shadowing, ask the host how to apply. Confirm age rules, signatures and forms before choosing a date. During the visit, you’re there to observe, not provide care.",
+    "whyItMatters": "A shadow can show how a team hands off work, handles busy periods and spends time between patient visits. It can also help you decide what to explore next.",
+    "careerConnection": "Consider a patient-facing role and a role that supports care in a different way. Ask the host which departments accept observers and follow its rules for patient privacy.",
+    "studentQuestion": "What would you want to learn in person that a career profile can’t show you?",
+    "activity": "Pick one role. Write three questions about training, teamwork and something you are curious to see. After the visit, note one thing that surprised you without recording patient details.",
+    "careerIds": [],
+    "topics": [
+      "Career planning",
+      "Education & training"
+    ],
+    "featured": false,
+    "checkedAt": "2026-12-16"
+  },
+  {
+    "id": "usnews-2026-career-ranking-guide",
+    "title": "Explore the 2026 U.S. News 100 Best Jobs list",
+    "editionYear": 2026,
+    "sourceLabel": "U.S. News & World Report",
+    "sourceUrl": "https://careers.usnews.com/best-jobs/rankings/the-100-best-jobs",
+    "checkedAt": "2026-11-08",
+    "evidenceStage": "Annual career-ranking resource · 2026 edition",
+    "summary": "Use the overall 100 Best Jobs list as one starting point for comparing occupations. The Career Library links verified 2026 ranks in selected career overviews. This is the overall list, not the separate healthcare-category ranking.",
+    "whyItMatters": "Rankings reflect a publisher’s measures and a particular year. Your interests, training options, daily tasks and local opportunities also matter when exploring a career.",
+    "careerConnection": "Read a career overview alongside its education and work-setting sections to build a fuller picture of the occupation.",
+    "studentQuestion": "What would you want to know about a career beyond its ranking?",
+    "activity": "Pick two careers in the library. Compare their duties and education before returning to the ranking.",
+    "careerIds": [],
+    "topics": [
+      "Career planning"
+    ],
+    "featured": false
+  },
+  {
+    "id": "aamc-doctors-safer-cars-2026",
+    "title": "How doctors and engineers work together to make cars safer",
+    "publishedAt": "2026-10-27",
+    "sourceLabel": "Association of American Medical Colleges",
+    "sourceUrl": "https://www.aamc.org/news/how-doctors-are-working-make-cars-safer",
+    "checkedAt": "2026-11-08",
+    "evidenceStage": "Career feature; multidisciplinary injury-prevention work",
+    "summary": "AAMC describes teams that combine crash investigations and injury data to inform vehicle design and emergency response. Trauma specialists, radiologists, first responders and engineers bring different skills to this work.",
+    "whyItMatters": "Healthcare careers can influence safety beyond the clinic. Understanding injuries can help teams ask how to prevent them or respond more effectively.",
+    "careerConnection": "Medicine, emergency medical services and biomedical engineering offer different ways to investigate injuries and improve safety.",
+    "studentQuestion": "What might an engineer and an emergency clinician notice about the same crash?",
+    "activity": "Compare the three related careers. Give each a different question to investigate about preventing or responding to an injury.",
+    "careerIds": [
+      "physicianmddo",
+      "emergencymedicaltechnician",
+      "biomedicalclinicalengineer"
+    ],
+    "topics": [
+      "Career stories",
+      "Technology"
+    ],
+    "featured": false
+  },
+  {
+    "id": "kstate-cardiovascular-profile-2026",
+    "title": "One Kansas research career connects heart health and spaceflight",
+    "publishedAt": "2026-09-09",
+    "sourceLabel": "Kansas State University",
+    "sourceUrl": "https://www.k-state.edu/news/articles/2026/09/carl-ade-big-12-faculty-of-the-year-cardiovascular-health.html",
+    "checkedAt": "2026-10-31",
+    "evidenceStage": "Researcher profile",
+    "summary": "K-State highlighted Carl Ade, whose work studies cardiovascular responses to stress. His projects connect heart effects of chemotherapy with NASA-supported research on spaceflight risks. This is a career profile, not a new clinical finding.",
+    "careerConnection": "Exercise physiology and research careers connect body-system knowledge with questions tested through studies.",
+    "studentQuestion": "Which body systems might matter to both an astronaut and someone receiving cancer care?",
+    "careerIds": [
+      "exercisephysiologist",
+      "researchscientist"
+    ],
+    "topics": [
+      "Career stories",
+      "Kansas"
+    ],
+    "whyItMatters": "One scientific interest can lead to several kinds of work. Studying how the heart and circulation respond to stress can connect questions about cancer care and spaceflight.",
+    "activity": "Read the Exercise Physiologist profile. Find one skill that could help investigate both exercise and spaceflight.",
+    "featured": false
+  }
+];
