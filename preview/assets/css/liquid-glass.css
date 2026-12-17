@@ -275,3 +275,35 @@ select,.searchbox,input[type=search],input[type=text],input[type=email],textarea
 .profile-emblem-mark{font-size:clamp(96px,14vw,140px);line-height:1;filter:drop-shadow(0 18px 30px rgba(0,0,0,.45))}
 @media (prefers-reduced-motion:no-preference){.profile-emblem-mark{animation:hcx-float 7s ease-in-out infinite}}
 @media(max-width:700px){.profile-emblem{width:100%;aspect-ratio:16/10}}
+
+/* ---------- 12. Profile section list: one glass panel with faint dividers ---------- */
+nav.profile-section-buttons{position:relative;isolation:isolate;display:flex!important;flex-direction:column;gap:0!important;padding:8px!important;border-radius:22px;
+  background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.02) 45%,rgba(255,255,255,.04)),rgba(10,18,32,.55);
+  -webkit-backdrop-filter:blur(26px) saturate(170%);backdrop-filter:blur(26px) saturate(170%);backdrop-filter:url(#hcx-lens-card) blur(22px) saturate(170%);
+  box-shadow:inset 0 1px 10px rgba(255,255,255,.07),inset 0 -12px 24px rgba(0,0,0,.2),0 20px 46px rgba(0,0,0,.38)}
+nav.profile-section-buttons::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;pointer-events:none;z-index:-1;
+  background:linear-gradient(135deg,rgba(255,255,255,.34),rgba(255,255,255,.06) 18%,transparent 36%,transparent 66%,rgba(255,255,255,.05) 84%,rgba(255,255,255,.16));
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+nav.profile-section-buttons .btn.secondary,nav.profile-section-buttons button{
+  display:block;width:100%;margin:0!important;padding:11px 14px!important;text-align:left;white-space:normal;
+  background:transparent!important;box-shadow:none!important;border:0!important;border-radius:12px!important;
+  -webkit-backdrop-filter:none!important;backdrop-filter:none!important;
+  color:var(--lg-muted)!important;font-weight:600;font-size:14px;line-height:1.35;transform:none!important}
+nav.profile-section-buttons button+button{position:relative}
+nav.profile-section-buttons button+button::before{content:"";position:absolute;left:14px;right:14px;top:0;height:1px;pointer-events:none;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.1) 10%,rgba(255,255,255,.1) 90%,transparent)}
+nav.profile-section-buttons button:hover{color:#fff!important;background:rgba(255,255,255,.04)!important}
+nav.profile-section-buttons button[aria-current=true]{color:#fff!important}
+/* lines next to the highlighted row disappear so the band reads cleanly */
+nav.profile-section-buttons button[aria-current=true]::before,nav.profile-section-buttons button[aria-current=true]+button::before{opacity:0}
+/* without the motion layer (or with reduced motion) the active row gets its own soft band */
+nav.profile-section-buttons:not(.hcx-pill-host) button[aria-current=true]{background:rgba(95,211,198,.14)!important}
+/* sliding band (from motion.js) */
+nav.profile-section-buttons .hcx-pill{border-radius:12px!important;
+  background:linear-gradient(90deg,rgba(95,211,198,.22),rgba(95,211,198,.08))!important;
+  box-shadow:inset 3px 0 0 var(--lg-teal),inset 0 1px 0 rgba(255,255,255,.14)!important}
+nav.profile-section-buttons button.btn,nav.profile-section-buttons button.btn:hover,nav.profile-section-buttons button.btn:active,nav.profile-section-buttons button.btn:focus{
+  box-shadow:none!important;transform:none!important;border:0!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+nav.profile-section-buttons button.btn:not([aria-current=true]){background:transparent!important}
+nav.profile-section-buttons button.btn:not([aria-current=true]):hover{background:rgba(255,255,255,.05)!important;color:#fff!important}
+#app nav.profile-section-buttons button.btn,#app nav.profile-section-buttons button.btn:hover,#app nav.profile-section-buttons button.btn:active{box-shadow:none!important;transform:none!important}
