@@ -254,3 +254,11 @@ hr{border-color:var(--lg-line)}
 select,.searchbox,input[type=search],input[type=text],input[type=email],textarea,
 .map-controls input,.map-controls select,.finder-fields select,.finder-fields input,.compact-sidebar select,.compact-search input,
 .news-filter-panel input,.news-filter-panel select,.profile-section-chooser select,.library-search input{border-color:rgba(255,255,255,.12)!important}
+
+/* ---------- 10. No decorative arrows on buttons ---------- */
+/* arrows stay only where they mean a direction: ← Back, Next →, ↗ opens another site */
+.inner-editorial .btn:not(.has-arrow):not(.secondary)::after,
+.inner-editorial .actions .btn.secondary:not(.has-arrow):not([target="_blank"])::after,
+.footer a::after{content:none!important;display:none!important}
+.home-button>span[aria-hidden="true"]{display:none}
+.btn,.home-button{gap:0}
