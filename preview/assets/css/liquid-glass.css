@@ -1,0 +1,222 @@
+/*
+  Liquid glass theme (dark, "Scrubs" palette).
+  Layers over the existing styles: remove this file and liquid-glass.js from index.html to return to the previous look.
+  Web approximation of Apple's Liquid Glass. Chrome/Edge get true lens refraction (SVG displacement maps in liquid-glass.js);
+  other browsers get blur plus the same rim and highlights.
+*/
+
+@font-face{font-family:'Bricolage Grotesque';font-style:normal;font-weight:700;font-display:swap;src:url(../fonts/bricolage-grotesque-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Bricolage Grotesque';font-style:normal;font-weight:800;font-display:swap;src:url(../fonts/bricolage-grotesque-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:'Geist';font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/geist-sans-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Geist';font-style:normal;font-weight:500;font-display:swap;src:url(../fonts/geist-sans-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Geist';font-style:normal;font-weight:600;font-display:swap;src:url(../fonts/geist-sans-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Geist';font-style:normal;font-weight:700;font-display:swap;src:url(../fonts/geist-sans-latin-700-normal.woff2) format('woff2')}
+
+/* ---------- 1. Tokens ---------- */
+:root{
+  --lg-bg:#0A1828; --lg-ink:#F1F5F9; --lg-muted:#B6C3D0; --lg-faint:#8FA2B4;
+  --lg-teal:#5FD3C6; --lg-teal-ink:#A9E9E2; --lg-blue:#8DB9E6; --lg-glow:#1E5A8C;
+  --lg-line:rgba(255,255,255,.14); --lg-field:rgba(6,12,22,.62);
+  --lg-display:'Bricolage Grotesque',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --lg-body:'Geist',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --lg-radius:22px;
+  /* existing site tokens, re-pointed to the dark palette */
+  --home-ink:var(--lg-ink); --home-muted:var(--lg-muted); --home-paper:transparent; --home-line:var(--lg-line);
+  --home-accent:var(--lg-teal-ink); --home-action:var(--lg-teal); --home-action-hover:#7FE3D8;
+  --home-active:rgba(95,211,198,.16); --home-surface:rgba(255,255,255,.05); --home-radius:999px;
+  --home-display:var(--lg-display); --home-body:var(--lg-body);
+  --navy:var(--lg-ink); --teal:var(--lg-teal); --tealDark:#7FE3D8; --mint:rgba(95,211,198,.16);
+  --paper:transparent; --line:var(--lg-line); --muted:var(--lg-muted); --coral:#FF9E7A;
+  color-scheme:dark;
+}
+@property --lx{syntax:'<percentage>';inherits:true;initial-value:70%}
+@property --ly{syntax:'<percentage>';inherits:true;initial-value:15%}
+
+/* ---------- 2. Page, background and type ---------- */
+html{background:var(--lg-bg)}
+body,body:has(.inner-editorial){background:transparent;color:var(--lg-ink);font-family:var(--lg-body);animation:lg-sweep 16s ease-in-out infinite alternate}
+@keyframes lg-sweep{0%{--lx:35%;--ly:4%}100%{--lx:96%;--ly:75%}}
+#hcx-bg{position:fixed;inset:0;z-index:-1;pointer-events:none;background:
+  radial-gradient(38% 50% at 86% 22%,var(--lg-glow),transparent 72%),
+  radial-gradient(34% 44% at 6% 82%,var(--lg-glow),transparent 72%),var(--lg-bg)}
+#hcx-bg::after{content:"";position:absolute;inset:0;background:var(--hcx-art,none) center/cover no-repeat;opacity:.5;
+  -webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,.45),rgba(0,0,0,.55) 40%,#000 70%);mask-image:linear-gradient(90deg,rgba(0,0,0,.45),rgba(0,0,0,.55) 40%,#000 70%)}
+body[data-hcx-bg=home]{--hcx-art:url(../images/glass/bg-home-heartbeat.svg)}
+body[data-hcx-bg=home] #hcx-bg::after{opacity:.75;animation:lg-pulse 2.6s ease-in-out infinite}
+@keyframes lg-pulse{50%{opacity:.45}}
+body[data-hcx-bg=library]{--hcx-art:url(../images/glass/bg-library-words.svg)}
+body[data-hcx-bg=match]{--hcx-art:url(../images/glass/bg-match-map.svg)}
+body[data-hcx-bg=therapeutic]{--hcx-art:url(../images/glass/bg-path-therapeutic.svg)}
+body[data-hcx-bg=diagnostic]{--hcx-art:url(../images/glass/bg-path-diagnostic.svg)}
+body[data-hcx-bg=informatics]{--hcx-art:url(../images/glass/bg-path-informatics.svg)}
+body[data-hcx-bg=support]{--hcx-art:url(../images/glass/bg-path-support.svg)}
+body[data-hcx-bg=biotech]{--hcx-art:url(../images/glass/bg-path-biotech.svg)}
+body[data-hcx-bg=calm]{--hcx-art:url(../images/glass/bg-calm-grid.svg)}
+
+#app,.home-editorial,.inner-editorial{background:transparent!important;color:var(--lg-ink)}
+h1,h2,h3,h4,.pagetitle,.home-editorial h1,.home-editorial h2,.inner-editorial h1,.inner-editorial h2{font-family:var(--lg-display);font-weight:800;letter-spacing:-.03em;color:#fff}
+h1,.home-editorial h1,.inner-editorial h1{line-height:1}
+.home-editorial h1 em,h1 em{font-style:normal;color:var(--lg-teal-ink)}
+p,li,.lede,.home-lede,.subhead,.description{color:var(--lg-muted)}
+.eyebrow,.home-kicker{color:var(--lg-teal-ink)}
+a:not(.btn):not(.home-button){color:var(--lg-teal-ink)}
+.inner-editorial a:not(.btn),.footer a{color:var(--lg-teal-ink)}
+:is(a,button,input,select,summary,[tabindex]:not([tabindex="-1"])):focus-visible{outline:3px solid var(--lg-blue)!important;outline-offset:3px}
+
+/* hard-coded dark text in the older stylesheets */
+.compare-chart-heading p,.compare-chart-note,.compare-source-note,.compare-row-note,.compare-context,.compare-detail .compare-meta,.compare-sources,
+.home-compare-copy>p:not(.home-kicker):not(.home-storage-note),.home-storage-note,.home-compare-guide small,
+.stat,.content p,.content li,.notice,.sonographer-profile .content .rich-intro,.hcl-note,.news-context,.news-checked,.opportunity-group-count,
+.footer-credit{color:var(--lg-muted)!important}
+.compare-benchmark,.tag,.hero-careers-heading,.map-pathways,.news-eyebrow,.news-topics,.opportunity-status,.library-search-clear,.news-collections button{color:var(--lg-teal-ink)!important}
+.hcl-checkitem strong,.hcl-table-scroll th,.hero-career-symbol,.favorites-storage-warning,.compact-career,.map-controls input,.map-controls select,
+.news-filter-panel input,.news-filter-panel select,.library-search [role=option]:hover,.library-search [aria-selected=true],.maintenance-notice{color:var(--lg-ink)!important}
+.counter{background:var(--lg-teal);color:var(--lg-bg)}
+
+/* ---------- 3. Glass materials ---------- */
+.top .topin,
+.panel,.careerCard,.profileCard,.feature,.map-card,.assessment-callout,.compact-main,.compact-library,.profile-summary,
+.hosa-event-card,.hosa-membership-card,.hosa-reflection,.hosa-international,.news-featured,.news-explore,.news-filter-panel,
+.compare-launch,.compare-picker,.compare-chart,.compare-detail,.compare-empty,.home-compare,.hero-careers,
+.hcl-source-card,.hcl-benefit-panel,.hcl-step,.hcl-note,.finder-controls,.finder-filter-panel,.library-search,.opportunity-status,
+.empty,.notice,.review-todo,.favorites-storage-warning,.maintenance-notice,.footer .wrap{
+  position:relative;isolation:isolate;
+  background:linear-gradient(160deg,rgba(255,255,255,.10),rgba(255,255,255,.02) 45%,rgba(255,255,255,.04)),rgba(10,18,32,.55)!important;
+  -webkit-backdrop-filter:blur(26px) saturate(170%);backdrop-filter:blur(26px) saturate(170%);
+  backdrop-filter:url(#hcx-lens-card) blur(22px) saturate(170%);
+  border:0!important;border-radius:var(--lg-radius)!important;
+  box-shadow:inset 0 1px 10px rgba(255,255,255,.08),inset 0 -12px 24px rgba(0,0,0,.2),0 20px 46px rgba(0,0,0,.38)!important;
+  color:var(--lg-ink)
+}
+/* soft gradient rim instead of a solid outline */
+.top .topin::before,
+.panel::before,.careerCard::before,.profileCard::before,.feature::before,.map-card::before,.assessment-callout::before,.compact-main::before,.compact-library::before,.profile-summary::before,
+.hosa-event-card::before,.hosa-membership-card::before,.hosa-reflection::before,.hosa-international::before,.news-featured::before,.news-explore::before,.news-filter-panel::before,
+.compare-launch::before,.compare-picker::before,.compare-chart::before,.compare-detail::before,.compare-empty::before,.home-compare::before,.hero-careers::before,
+.hcl-source-card::before,.hcl-benefit-panel::before,.hcl-step::before,.hcl-note::before,.finder-controls::before,.finder-filter-panel::before,.library-search::before,
+.empty::before,.notice::before,.review-todo::before,.favorites-storage-warning::before,.maintenance-notice::before,.footer .wrap::before{
+  content:"";position:absolute;inset:0;border-radius:inherit;padding:1.25px;pointer-events:none;z-index:-1;
+  background:linear-gradient(140deg,rgba(255,255,255,.5),rgba(255,255,255,.07) 26%,rgba(255,255,255,0) 50%,rgba(255,255,255,.05) 74%,rgba(255,255,255,.24));
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude
+}
+/* moving light that crosses every panel */
+.careerCard::after,.profileCard::after,.feature::after,.map-card::after,.assessment-callout::after,.profile-summary::after,.compare-chart::after,.home-compare::after,.top .topin::after{
+  content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1;
+  background:radial-gradient(460px circle at var(--lx) var(--ly),rgba(255,255,255,.12),transparent 60%);background-attachment:fixed
+}
+
+/* matte: long reading, filters, footer */
+.panel,.compact-library,.finder-filter-panel,.news-filter-panel,.hcl-benefit-panel,.hcl-step,.footer .wrap,.content,.canonical-section,.profile-section{
+  --lg-matte:1
+}
+.panel,.compact-library,.finder-filter-panel,.news-filter-panel,.hcl-benefit-panel,.hcl-step,.footer .wrap{
+  background-color:rgba(14,20,34,.86)!important;
+  background-image:radial-gradient(rgba(255,255,255,.045) 1px,transparent 1.2px)!important;background-size:4px 4px!important;
+  -webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px)
+}
+
+/* clear: small highlights with big text */
+.profile-summary,.hero-careers,.compare-chart{
+  background:rgba(255,255,255,.035)!important;
+  -webkit-backdrop-filter:blur(2px) saturate(150%);backdrop-filter:url(#hcx-lens-card) saturate(150%);
+  text-shadow:0 1px 14px rgba(0,0,0,.7)
+}
+
+/* chips and small icon tiles */
+.tag,.stat,.fact,.career-emoji,.careericon,.feature .symbol,.compare-topic-icon,.hcl-checkitem .checkicon,.orbit .center,.float,
+.hcl-glossary li,.hcl-checkitem,.hosa-event-card .tag,.news-collections button{
+  background:rgba(255,255,255,.08)!important;border:1px solid rgba(255,255,255,.12)!important;color:var(--lg-ink);box-shadow:none!important
+}
+.herovisual,.home-career-image,.hcl-feature-figure,.hcl-inline-figure{background:rgba(255,255,255,.05)!important;border-color:transparent!important}
+
+/* form fields */
+select,.searchbox,input[type=search],input[type=text],input[type=email],textarea,
+.map-controls input,.map-controls select,.finder-fields select,.finder-fields input,.compact-sidebar select,.compact-search input,
+.news-filter-panel input,.news-filter-panel select,.profile-section-chooser select,.library-search input{
+  background:var(--lg-field)!important;color:var(--lg-ink)!important;border:1px solid rgba(255,255,255,.22)!important;border-radius:14px!important
+}
+::placeholder{color:var(--lg-faint)!important;opacity:1}
+select option{background:#0E1B2C;color:var(--lg-ink)}
+input[type=range],input[type=radio],input[type=checkbox],progress{accent-color:var(--lg-teal)}
+
+/* lists and tables */
+.hcl-table-scroll th{background:rgba(255,255,255,.08)!important}
+.hcl-table-scroll tbody tr:nth-child(even){background:rgba(255,255,255,.035)!important}
+.hcl-table-scroll td,.hcl-table-scroll th{border-color:var(--lg-line)!important}
+.compact-career:hover,.library-search [role=option]:hover,.library-search [aria-selected=true]{background:rgba(95,211,198,.14)!important}
+.library-search [role=listbox]{background:rgba(12,20,34,.96)!important;border:1px solid var(--lg-line)!important;border-radius:16px!important}
+.compare-bar-track{background:rgba(255,255,255,.1)!important}
+.cardfoot,.home-start>a,.home-start h2,.home-discover,.sectionhead{border-color:var(--lg-line)!important}
+hr{border-color:var(--lg-line)}
+
+/* ---------- 4. Glossy controls ---------- */
+.btn,.home-button,.inner-editorial .btn{
+  background:linear-gradient(180deg,rgba(255,255,255,.5),rgba(255,255,255,.12) 46%,rgba(255,255,255,0) 54%),var(--lg-teal)!important;
+  color:var(--lg-bg)!important;border:0!important;border-radius:999px!important;font-weight:700;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.6),inset 0 -6px 12px rgba(0,0,0,.12),0 10px 26px rgba(0,0,0,.35)!important;
+  text-decoration:none!important;transition:transform .2s cubic-bezier(.16,1,.3,1),box-shadow .2s
+}
+.btn:hover,.home-button:hover,.inner-editorial .btn:not(:disabled):hover{transform:translateY(-1px)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 14px 32px rgba(0,0,0,.45)!important}
+.btn:active,.home-button:active{transform:scale(.97)!important}
+.inner-editorial .assessment a.btn{color:var(--lg-bg)!important}
+/* secondary and text-style buttons become clear glass pills */
+.btn.secondary,.inner-editorial .btn.secondary,.inner-editorial .assessment a.btn.secondary,.heart,.compare-choice,.compare-topics button,.nav .nav-hosa{
+  background:linear-gradient(180deg,rgba(255,255,255,.2),rgba(255,255,255,.05) 45%,rgba(255,255,255,.02) 60%,rgba(255,255,255,.05)),rgba(20,70,92,.45)!important;
+  color:#fff!important;border:0!important;border-radius:999px!important;text-decoration:none!important;
+  -webkit-backdrop-filter:blur(8px) saturate(190%);backdrop-filter:blur(8px) saturate(190%);backdrop-filter:url(#hcx-lens-pill) blur(2px) saturate(190%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.55),inset 0 2px 10px rgba(255,255,255,.12),inset 0 -12px 20px rgba(0,0,0,.25),0 10px 26px rgba(0,0,0,.35)!important;
+  padding-left:18px!important;padding-right:18px!important
+}
+.heart{padding:0!important;width:40px;height:40px}
+.heart.active,.compare-choice.is-selected,.compare-topics button[aria-pressed=true],.news-collections button[aria-pressed="true"]{background:rgba(95,211,198,.3)!important;color:#fff!important}
+.assessment-options label{background:rgba(255,255,255,.06)!important;border:1px solid rgba(255,255,255,.16)!important;border-radius:18px!important;color:var(--lg-ink)!important}
+.assessment-options label:has(input:checked){background:rgba(95,211,198,.18)!important;border-color:var(--lg-teal)!important}
+
+/* ---------- 5. Header and footer ---------- */
+.top{background:transparent!important;border:0!important;padding-top:14px}
+.top .topin{max-width:1190px;margin:0 auto;padding:6px 10px 6px 16px!important;min-height:64px;
+  background:linear-gradient(180deg,rgba(255,255,255,.16),rgba(255,255,255,.04) 45%,rgba(255,255,255,.02) 60%,rgba(255,255,255,.05)),rgba(14,40,60,.55)!important;
+  backdrop-filter:url(#hcx-lens-pill) blur(10px) saturate(190%);border-radius:999px!important}
+@media (max-width:900px){.top .topin{border-radius:28px!important;margin:0 12px}}
+.logo{color:#fff;font-family:var(--lg-display)}
+.logomark{background:var(--lg-teal)!important;color:var(--lg-bg)!important;border-radius:999px!important;font-family:var(--lg-display);font-weight:800}
+.nav button{color:#E4EAF1!important;border-radius:999px!important;background:transparent}
+.nav button:hover,.nav button.current{background:rgba(255,255,255,.12)!important;color:#fff!important}
+.footer{background:transparent!important;border:0!important;color:var(--lg-muted)!important;padding:10px 0 28px}
+.footer .wrap{max-width:1190px;padding:24px 32px!important}
+
+/* ---------- 6. Motion and accessibility fallbacks ---------- */
+.careerCard,.feature,.map-card,.home-career-link{transition:transform .3s cubic-bezier(.16,1,.3,1),box-shadow .3s}
+.careerCard:hover,.map-card:hover{transform:translateY(-3px)}
+@supports (animation-timeline: view()){
+  .careerCard,.feature,.map-card,.hosa-event-card,.news-story,.compare-detail{animation:lg-rise linear both;animation-timeline:view();animation-range:entry 0% cover 30%}
+}
+@keyframes lg-rise{from{transform:translateY(36px)}}
+@media (prefers-reduced-motion:reduce){
+  body,body[data-hcx-bg=home] #hcx-bg::after{animation:none!important}
+  .careerCard,.feature,.map-card,.hosa-event-card,.news-story,.compare-detail{animation:none!important}
+  .careerCard:hover,.map-card:hover,.btn:hover,.home-button:hover{transform:none!important}
+}
+@media (prefers-reduced-transparency:reduce){
+  .top .topin,.panel,.careerCard,.profileCard,.feature,.map-card,.assessment-callout,.compact-main,.compact-library,.profile-summary,
+  .news-featured,.news-explore,.compare-chart,.compare-detail,.home-compare,.footer .wrap{background:#13233A!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+  #hcx-bg::after{opacity:.2!important}
+}
+@media print{
+  :root{--lg-ink:#111;--lg-muted:#333}
+  html,body{background:#fff!important;color:#111!important}
+  #hcx-bg{display:none}
+  *{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;box-shadow:none!important;text-shadow:none!important}
+  .panel,.careerCard,.profileCard,.feature,.profile-summary,.compare-chart,.compare-detail{background:#fff!important;color:#111!important}
+  h1,h2,h3,h4{color:#111!important}
+}
+
+/* ---------- 7. Fixes found in review ---------- */
+/* headings receive focus after each page change; keep that silent for mouse users */
+#app :is(h1,h2)[tabindex="-1"]:focus,#app :is(h1,h2):focus:not(:focus-visible){outline:none!important;box-shadow:none!important}
+.inner-editorial .compact-main,.compact-main{padding:24px!important}
+@media(max-width:760px){.inner-editorial .compact-main,.compact-main{padding:16px!important}}
+.inner-editorial .profile-summary,.profile-summary{padding:28px!important}
+.home-compare{border-radius:0!important}
+.home-compare::before{display:none}
+@media(max-width:760px){.inner-editorial .profile-summary,.profile-summary{padding:18px!important}}
