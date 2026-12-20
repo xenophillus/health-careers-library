@@ -220,3 +220,36 @@ hr{border-color:var(--lg-line)}
 .home-compare{border-radius:0!important}
 .home-compare::before{display:none}
 @media(max-width:760px){.inner-editorial .profile-summary,.profile-summary{padding:18px!important}}
+
+/* ---------- 8. UI/UX Pro Max review (Dec 2026) ---------- */
+/* Phones: one Menu button instead of seven tiny nav buttons (nav-toggle is added by liquid-glass.js) */
+.nav-toggle{display:none}
+@media(max-width:700px){
+  .top .topin{grid-template-columns:1fr auto!important;align-items:center;padding-top:6px!important;padding-bottom:6px!important}
+  .top .logo{grid-column:1!important;grid-row:1!important;padding:10px 0!important}
+  .nav-toggle{display:inline-flex;align-items:center;justify-content:center;grid-column:2;grid-row:1;min-height:44px;min-width:72px;padding:0 18px;
+    border:0;border-radius:999px;background:rgba(255,255,255,.12);color:#fff;font:600 15px/1 var(--lg-body);cursor:pointer;touch-action:manipulation}
+  .nav-toggle:hover{background:rgba(255,255,255,.2)}
+  .top:not(.nav-open) .nav-primary,.top:not(.nav-open) .nav-opportunities{display:none!important}
+  .top.nav-open .nav-primary,.top.nav-open .nav-opportunities{grid-column:1/-1!important;display:flex!important;flex-direction:column;align-items:stretch;gap:2px;padding:6px 0 10px}
+  .top.nav-open .nav-primary{grid-row:2!important;border-top:1px solid var(--lg-line)}
+  .top.nav-open .nav-opportunities{grid-row:3!important;border-top:1px solid var(--lg-line)!important}
+  .top.nav-open .nav button,.top.nav-open .nav .nav-hosa{min-height:48px;padding:12px 14px!important;font-size:16px!important;text-align:left!important;white-space:normal}
+  .top.nav-open .nav .nav-hosa{margin-top:6px}
+}
+
+/* Readable text: no reading text under 12px, body copy 16px on phones */
+.home-kicker,.home-start h2,.home-career-caption p,.home-storage-note{font-size:12px!important}
+.home-start small,.home-compare-guide small,.footer,.footer-credit{font-size:14px!important}
+@media(max-width:700px){
+  .home-lede,.home-compare-copy>p:not(.home-kicker):not(.home-storage-note){font-size:16px!important}
+  .home-start small{font-size:15px!important}
+}
+/* Footer links: comfortable tap targets */
+.footer a{display:inline-block;padding:6px 0}
+
+/* Calmer heartbeat: three beats on arrival, then it rests; fainter behind text on phones */
+body[data-hcx-bg=home] #hcx-bg::after{animation:lg-pulse 2.6s ease-in-out 3}
+@media(max-width:700px){body[data-hcx-bg=home] #hcx-bg::after{opacity:.4}}
+/* the moving light costs battery on phones; keep it for mouse users */
+@media(hover:none){body,body:has(.inner-editorial){animation:none}}

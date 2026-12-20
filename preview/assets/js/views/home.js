@@ -13,7 +13,7 @@ const featuredSelection=featuredForPage(eligibleMedia,tabStorage);
 const arrow='<svg class="home-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>';
 function featuredCareer(item){
  const career=careerMap.find(c=>c.id===item.id),label=categoryLabels[item.id]||career.pathways[0];
- return `<article class="home-career"><a class="home-career-link" href="#career-map/${esc(item.id)}"><div class="home-career-image"><img src="${esc(item.assetPath)}" alt="${esc(item.alt)}" width="${item.width}" height="${item.height}" loading="eager"></div><div class="home-career-caption"><p>${esc(label)}</p><h3>${esc(career.title)} ${arrow}</h3></div></a></article>`;
+ return `<article class="home-career"><a class="home-career-link" href="#career-map/${esc(item.id)}"><div class="home-career-image"><img src="${esc(item.assetPath)}" alt="${esc(item.alt)}" width="${item.width}" height="${item.height}" loading="lazy" decoding="async"></div><div class="home-career-caption"><p>${esc(label)}</p><h3>${esc(career.title)} ${arrow}</h3></div></a></article>`;
 }
 export function home(){
  return `<div class="home-editorial">
