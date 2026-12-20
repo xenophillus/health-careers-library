@@ -2,7 +2,8 @@
 // 1. Adds the fixed background layer and the SVG lens filters used by liquid-glass.css.
 // 2. Picks a background for the current page: heartbeat on Home, map lines on Find My Match,
 //    career words in the Career Library, and the pathway's motif mix on career profiles.
-// It only reads the page; it never changes the site's content, routing or saved data.
+// 3. On phones, adds a Menu button that shows and hides the main navigation.
+// It never changes the site's content, routing or saved data.
 
 const LENS = [
   ['hcx-lens-card', './assets/images/glass/lens-card.png', 0.35],
@@ -67,8 +68,34 @@ function pickBackground() {
   if (document.body.dataset.hcxBg !== bg) document.body.dataset.hcxBg = bg;
 }
 
+// Phones: fold the seven nav buttons behind one Menu button so the page starts with content.
+function addMenuToggle() {
+  const top = document.querySelector('.top');
+  const nav = top && top.querySelector('.nav');
+  if (!nav || top.querySelector('.nav-toggle')) return;
+  nav.id = nav.id || 'main-nav';
+  const btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = 'nav-toggle';
+  btn.setAttribute('aria-controls', nav.id);
+  btn.setAttribute('aria-expanded', 'false');
+  btn.textContent = 'Menu';
+  const setOpen = (open) => {
+    top.classList.toggle('nav-open', open);
+    btn.setAttribute('aria-expanded', String(open));
+    btn.textContent = open ? 'Close' : 'Menu';
+  };
+  btn.addEventListener('click', () => setOpen(!top.classList.contains('nav-open')));
+  nav.addEventListener('click', (e) => { if (e.target.closest('button')) setOpen(false); });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && top.classList.contains('nav-open')) { setOpen(false); btn.focus(); }
+  });
+  nav.before(btn);
+}
+
 function start() {
   addLayers();
+  addMenuToggle();
   pickBackground();
   window.addEventListener('hashchange', () => requestAnimationFrame(pickBackground));
   const app = document.getElementById('app');
