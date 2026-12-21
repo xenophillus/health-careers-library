@@ -38,21 +38,21 @@ export const experiences = [
   {
     "id": "srhc-clinic-careers-collective-2026",
     "title": "1st Annual Clinic Careers Collective",
-    "summary": "Salina Regional Health Center invites high school seniors interested in healthcare to explore career opportunities in its specialty clinics.",
+    "summary": "Explore how teams work in specialty clinics at Salina Regional Health Center’s Clinic Careers Collective.",
     "format": "In person",
     "formatKey": "in-person",
     "type": "Career exploration",
     "region": "Salina",
     "location": "Salina Regional Health Center, downstairs conference rooms 6 and 7, 400 South Santa Fe, Salina, Kansas",
-    "status": "Drop-in event",
+    "status": "Past event; next date not announced",
     "dateLabel": "December 4, 2026",
     "timeLabel": "5–7 p.m. Central; come and go",
-    "eligibility": "High school seniors interested in healthcare.",
-    "deadlineLabel": "Drop in during the event window",
+    "eligibility": "The December 4 event was for high school seniors interested in healthcare.",
+    "deadlineLabel": "The December 4 event has ended.",
     "cost": "Not stated",
     "sourceUrl": "https://www.srhc.com/careers/careers.php",
     "sourceLabel": "Salina Regional Health Center",
-    "checkedAt": "2026-11-19",
+    "checkedAt": "2026-12-21",
     "startAt": "2026-12-04T17:00:00-06:00",
     "endAt": "2026-12-04T19:00:00-06:00",
     "deadlineAt": null,
@@ -61,15 +61,15 @@ export const experiences = [
     "careerIds": [],
     "availability": "watchlist",
     "learn": [
-      "At check-in, students receive a Clinic Passport to guide their visits to the specialty clinics.",
-      "Students can meet clinic staff and healthcare leaders, get a hands-on look at clinic work, and learn about the roles that support patient care.",
-      "Students are welcome to bring a résumé. The event will also offer résumé assistance, professional headshots, and prize drawings."
+      "Students received a Clinic Passport to guide their visits to specialty clinics.",
+      "Students could meet clinic staff and healthcare leaders and learn about roles that support patient care.",
+      "Students were welcome to bring a résumé. The event offered résumé assistance, professional headshots and prize drawings."
     ],
-    "participation": "The event is open to high school seniors interested in healthcare. Students may arrive at any point during the event.",
-    "organizerTiming": "Friday, December 4, 2026, from 5 to 7 p.m. Central at Salina Regional Health Center, downstairs conference rooms 6 and 7, 400 South Santa Fe, Salina, Kansas.",
+    "participation": "At the December 4 event, high school seniors could drop in and meet specialty clinic teams.",
+    "organizerTiming": "Salina Regional Health Center hosted this event on December 4, 2026. A next date has not been announced.",
     "careerContext": "The event introduces students to careers in specialty clinics and how clinical teams work together.",
-    "nextStep": "Event details are available on the hospital’s careers page.",
-    "ctaLabel": "View the hospital’s event information",
+    "nextStep": "Check with Salina Regional Health Center for future events.",
+    "ctaLabel": "Visit Salina Regional Health Center",
     "nextStepUrl": "https://www.srhc.com/careers/careers.php"
   },
   {
@@ -318,7 +318,7 @@ export const experiences = [
     "organizerTiming": "Presented by Salina Regional Health Center and KU School of Medicine–Salina. The next event date will be announced; the linked 2025 program gives a look at the experience."
   },
   {
-    "checkedAt": "2026-10-31",
+    "checkedAt": "2026-12-21",
     "startAt": null,
     "endAt": null,
     "deadlineAt": null,
@@ -341,11 +341,11 @@ export const experiences = [
     "dateLabel": "March 1–2, 2027",
     "endDate": "2027-03-02",
     "timeLabel": "Check-in March 1 at 8 a.m.; anticipated close March 2 at 4 p.m. Calendar does not specify timezone.",
-    "deadlineLabel": "Chapter registration scheduled December 1–18, 2026; closes at 11:59 p.m., timezone not stated. Your school may set an earlier deadline.",
+    "deadlineLabel": "Regular registration ended December 18, 2026",
     "deadlineDate": "2026-12-18",
     "cost": "$65 student-member registration in the 2026–27 calendar; ask your advisor about travel, lodging and other chapter costs.",
     "note": "Attendance and competition participation are arranged through your chapter, not automatic with membership.",
-    "nextStep": "Talk with your HOSA advisor now about events, qualification and your chapter’s plans. Check the official calendar together before the December registration window.",
+    "nextStep": "The regular registration window ended December 18. Ask your chapter advisor about your participation and any event requirements.",
     "ctaLabel": "Kansas HOSA State Leadership Conference details",
     "sourceUrl": "https://www.kansashosa.org/state-leadership-conference",
     "sourceLabel": "Kansas HOSA conference guide and 2026–27 calendar",
@@ -357,8 +357,8 @@ export const experiences = [
       "phlebotomist"
     ],
     "nextStepUrl": "https://www.kansashosa.org/state-leadership-conference",
-    "participation": "Kansas HOSA members affiliated for the current school year participate through their chapters. Work with your advisor on registration and event preparation; some competitions involve regional qualification, testing or advance uploads. Student registration is $65, with travel and lodging planned through your chapter.",
-    "organizerTiming": "Organized by Kansas HOSA at the Hyatt Regency / Century II in Wichita, March 1–2, 2027. Chapter registration is scheduled for December 1–18, 2026; check your advisor’s school deadline and the official calendar."
+    "participation": "The regular registration window ended December 18. Ask your chapter advisor about your participation and any event requirements.",
+    "organizerTiming": "Organized by Kansas HOSA at the Hyatt Regency / Century II in Wichita, March 1–2, 2027."
   },
   {
     "checkedAt": "2026-10-31",
@@ -778,10 +778,112 @@ export const experiences = [
     "careerIds": [
       "pharmacist"
     ]
+  },
+  {
+    "id": "salina-tech-dental-hygiene-program-visit",
+    "title": "Visit Salina Tech’s dental hygiene program",
+    "summary": "Interested in dental hygiene? Ask Salina Tech’s enrollment specialist about a tour or program shadow to see how hygienists train.",
+    "type": "Career exploration",
+    "region": "Salina",
+    "format": "In person",
+    "formatKey": "in-person",
+    "location": "Salina Area Technical College, Salina, Kansas",
+    "status": "Ask the program about visits",
+    "availability": "watchlist",
+    "registrationVerified": false,
+    "startAt": null,
+    "endAt": null,
+    "deadlineAt": null,
+    "timezone": null,
+    "dateLabel": "Contact the program; no public visit date announced",
+    "cost": "Not stated",
+    "eligibility": "Ask Salina Tech whether visits are available for high school students.",
+    "learn": [
+      "Ask how students learn dental hygiene skills.",
+      "Find out what a tour or shadow includes before arranging a visit."
+    ],
+    "participation": "High school access and patient observation are not confirmed. A program visit is separate from the observation hours required for admission.",
+    "organizerTiming": "Salina Area Technical College; contact the dental enrollment specialist about timing.",
+    "nextStep": "Ask the dental enrollment specialist about a program tour or shadow.",
+    "ctaLabel": "View the dental hygiene program contact",
+    "sourceUrl": "https://salinatech.edu/dental-hygiene/#contact",
+    "nextStepUrl": "https://salinatech.edu/dental-hygiene/#contact",
+    "sourceLabel": "Salina Area Technical College",
+    "careerIds": [
+      "dentalhygienist"
+    ],
+    "checkedAt": "2026-12-21"
   }
 ];
 
 export const healthcareNews = [
+  {
+    "id": "kdhe-rural-referrals-dec-2026",
+    "title": "Kansas looks for better ways to connect patients to care",
+    "sourceUrl": "https://www.kdhe.ks.gov/m/NewsFlash/Home/Detail/2319",
+    "sourceLabel": "Kansas Department of Health and Environment",
+    "summary": "Kansas invited rural health departments and care providers to test ways to improve referrals. A public health analyst could help check whether referrals sent by one organization actually reach the other.",
+    "evidenceStage": "Call for proposals; not an award or a new Salina service",
+    "careerIds": [
+      "publichealthanalyst"
+    ],
+    "topics": [
+      "Kansas",
+      "Public health"
+    ],
+    "checkedAt": "2026-12-21",
+    "featured": false,
+    "publishedAt": "2026-12-18",
+    "whyItMatters": "A referral being sent does not tell you whether it was received or whether the person got care.",
+    "careerConnection": "Public health analysts can compare referral counts and identify what the records do not show.",
+    "studentQuestion": "What would you count to tell whether the referral process improved?",
+    "activity": "List one measure for referrals received and another for visits completed."
+  },
+  {
+    "id": "fda-clinical-trial-oversight-dec-2026",
+    "title": "FDA proposes changes to clinical trial oversight",
+    "sourceUrl": "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
+    "sourceLabel": "U.S. Food and Drug Administration",
+    "summary": "The FDA proposed clearer responsibilities for the organizations and investigators running studies. For students exploring clinical research, it’s a look at who protects participants and checks that results can be trusted.",
+    "evidenceStage": "Proposed rule; not final",
+    "careerIds": [
+      "clinicaltrialsmonitor",
+      "clinicaltrialsresearchcoordinator"
+    ],
+    "topics": [
+      "Clinical research"
+    ],
+    "checkedAt": "2026-12-21",
+    "featured": false,
+    "publishedAt": "2026-12-18",
+    "whyItMatters": "Clear responsibilities help research teams protect participants and keep results reliable.",
+    "careerConnection": "Clinical trials coordinators help run studies at research sites; monitors check how studies are carried out.",
+    "studentQuestion": "Why should a study team be clear about who checks its records?",
+    "activity": "Compare the coordinator and monitor profiles. Find one responsibility for each."
+  },
+  {
+    "id": "who-score-health-data-dec-2026",
+    "title": "Better health records don’t always lead to better decisions",
+    "sourceUrl": "https://www.who.int/news/item/17-12-2026-who-global-assessment-reveals-stronger-health-information-systems",
+    "sourceLabel": "World Health Organization",
+    "summary": "A WHO report covering 145 countries found progress in tracking births and deaths, but many countries still struggle to use health data to guide decisions. That’s where health information and public health work intersect.",
+    "evidenceStage": "Global assessment of health information systems",
+    "careerIds": [
+      "healthinformationtechnician",
+      "publichealthanalyst"
+    ],
+    "topics": [
+      "Health Informatics",
+      "Public health"
+    ],
+    "checkedAt": "2026-12-21",
+    "featured": false,
+    "publishedAt": "2026-12-17",
+    "whyItMatters": "Collecting information is only the first step. Decision-makers need data they can trust and use.",
+    "careerConnection": "Health information technicians help maintain usable records. Public health analysts use data to look for patterns.",
+    "studentQuestion": "Why is recording a death different from recording its cause accurately?",
+    "activity": "Describe one local health decision that could benefit from accurate records."
+  },
   {
     "id": "who-financial-protection-2026",
     "title": "WHO puts the cost of getting care in focus",
@@ -1152,6 +1254,30 @@ export const healthcareNews = [
 ];
 
 export const healthcareArticles = [
+  {
+    "id": "getting-into-biomedical-equipment-repair",
+    "title": "Getting into biomedical equipment repair",
+    "sourceUrl": "https://aami.org/focus-area/healthcare-technology-management/bmet-apprenticeship/",
+    "sourceLabel": "AAMI",
+    "summary": "A certificate or associate degree is a common route into testing and repairing medical equipment. AAMI also offers a two-year registered apprenticeship through participating employers. Apply to an employer’s posting; the interest list isn’t an application or a placement.",
+    "evidenceStage": "Career guide; no Kansas opening verified",
+    "careerIds": [
+      "biomedicalclinicaltechnician"
+    ],
+    "topics": [
+      "Career planning",
+      "Education & training"
+    ],
+    "checkedAt": "2026-12-21",
+    "featured": false,
+    "additionalSources": [
+      "https://www.bls.gov/ooh/installation-maintenance-and-repair/medical-equipment-repairers.htm"
+    ],
+    "careerConnection": "Biomedical equipment technicians test, maintain and repair devices used in patient care.",
+    "whyItMatters": "School and apprenticeship offer different ways to build equipment-testing and repair skills.",
+    "studentQuestion": "How would you tell whether an apprenticeship is recruiting or just collecting names?",
+    "activity": "Read AAMI’s apprentice information and identify who hires and where you would apply."
+  },
   {
     "id": "salina-cancer-care-team-registry-radiation",
     "title": "Two jobs at one cancer center: cancer registrar and radiation therapist",
