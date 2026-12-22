@@ -320,3 +320,15 @@ body[data-hcx-bg=home] #hcx-bg::after{opacity:.55}
 /* Reset filters button: was an unstyled grey browser button */
 #opportunity-reset,#news-reset{min-height:44px;padding:0 18px;border:0;border-radius:999px;background:rgba(255,255,255,.1);color:var(--lg-ink);font:600 15px/1 var(--lg-body);cursor:pointer}
 #opportunity-reset:hover,#news-reset:hover{background:rgba(255,255,255,.18)}
+
+/* ---------- 10. Nested corners (Dec 2026) ----------
+   Measured: where a rounded control sits in a container's corner, the container's radius
+   is derived from the control, outer = inner + gap, instead of shrinking the inner one to ~0. */
+/* Header: its corner pills are 42px tall (radius 21) and sit 10px in, so the bar gets 31px, not a full capsule */
+@media(min-width:701px){.top .topin{border-radius:31px!important}}
+/* Phone header: the Menu button (radius 22) sits 10px in */
+@media(max-width:700px){.top .topin{border-radius:32px!important}}
+/* Search and filter panels: inline controls share one 14px radius; the panel is 14px + its padding */
+.library-search,.news-filter-panel{--ctl-r:14px;--gap:20px;border-radius:calc(var(--ctl-r) + var(--gap))!important}
+@media(max-width:700px){.library-search,.news-filter-panel{--gap:16px}}
+.library-search input,.library-search .btn,.news-filter-panel select,.news-filter-panel button,#opportunity-reset,#news-reset{border-radius:var(--ctl-r)!important}
