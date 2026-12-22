@@ -296,3 +296,11 @@ body,body:has(.inner-editorial){animation:none!important}
 .compare-topics button .hcx-icon{margin-right:8px;color:var(--lg-muted)}
 .compare-topic-icon{margin-right:10px}
 .empty-icon{color:var(--lg-muted);margin-bottom:8px}
+
+/* Details: Previous points back, quiet footer links, calm filter groups, fainter library word art */
+.inner-editorial nav[aria-label="Career result pages"] .btn:first-child::after{content:none}
+.inner-editorial nav[aria-label="Career result pages"] .btn:first-child::before{content:"← " / ""}
+.footer a::after{content:none!important}
+.finder-range{border:1px solid var(--lg-line)!important;border-radius:16px!important}
+body[data-hcx-bg=library] #hcx-bg::after{opacity:.22}
+body[data-hcx-bg=home] #hcx-bg::after{opacity:.55}
