@@ -343,3 +343,29 @@ body[data-hcx-bg=home] #hcx-bg::after{opacity:.55}
 /* More cards that lost their side padding to the older flat layout (found by measuring every glass card) */
 .compare-launch,.compare-empty,.inner-editorial .feature,.inner-editorial .hosa-school-interest,.inner-editorial .map-card.news-source-card,.feature,.map-card.news-source-card{padding:24px!important}
 @media(max-width:700px){.compare-launch,.compare-empty,.inner-editorial .feature,.inner-editorial .hosa-school-interest,.inner-editorial .map-card.news-source-card,.feature,.map-card.news-source-card{padding:20px!important}}
+
+/* ---------- 12. Impeccable typeset + clarify (Dec 22) ----------
+   Roles (Bricolage 600 for headings, Geist 400/600 for everything else):
+   display 41-66px · section 28-36px · card 20px (featured card 24px) · minor 17px
+   lede 18px · body 16px · button/label 15px/600 · meta 14px. Light text on dark: line-height 1.6. */
+.inner-editorial h2,.home-editorial h2,main h2{font-size:clamp(28px,1.5vw + 20px,36px)!important;line-height:1.15!important}
+.home-start h2{font-size:15px!important;line-height:1.4!important;color:var(--lg-muted)!important}
+.inner-editorial h3,.home-editorial h3,main h3{font-size:20px!important;line-height:1.3!important}
+.inner-editorial .news-story-title,main .news-story-title{font-size:24px!important;line-height:1.25!important}
+.inner-editorial h4,main h4{font-size:17px!important;line-height:1.35!important}
+main p,main li,main dd{font-size:16px;line-height:1.6}
+.home-lede,.lede,.news-intro{font-size:18px!important;line-height:1.55!important}
+.footnote,.news-checked,.news-context,.news-evidence,figcaption,main small,.home-storage-note,.profile-photo-credit-link,.home-sub-link,.finder-range label,.finder-range span{font-size:14px!important;line-height:1.5!important}
+.btn,.home-button,main button,.nav button,.nav .nav-hosa{font-size:15px!important;font-weight:600!important}
+main strong,main b,legend,output,.opportunity-cta,.news-topics{font-weight:600!important}
+h1,h2,h3,h4{text-wrap:balance}
+main p,main li{text-wrap:pretty}
+/* Labels above headings repeat or decorate the heading, so they go; the quiz "Question 3 of 12" label stays */
+.home-kicker,.eyebrow:not(.step-label){display:none!important}
+/* The 01/02/03 on Home were not steps in order */
+.home-step{display:none!important}
+.home-start>a{grid-template-columns:minmax(0,1fr) 18px!important}
+/* stragglers found by measuring */
+.home-text-link,.hosa-interest{font-size:15px!important;font-weight:600!important}
+.home-career-caption p,.home-photo-credit,.home-photo-credit a,.home-careers + p a,.home-careers + p{font-size:14px!important}
+main label strong,main span[style*="650"],.compare-value strong{font-weight:600!important}

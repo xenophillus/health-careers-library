@@ -184,7 +184,7 @@ async function shareSavedCareers(){
  const input=document.createElement('input');input.type='text';input.readOnly=true;input.value=url;input.style.width='100%';label.append(input);host.append(label);
  const message=document.createElement('p');host.append(message);
  try{if(!navigator.clipboard?.writeText)throw Error('Unavailable');await navigator.clipboard.writeText(url);message.textContent='Link copied. Anyone with this link can see these career titles.';}
- catch{message.textContent='Copy this link to share these career titles. Your saved careers and answers are unchanged.';input.focus();input.select();}
+ catch{message.textContent='Copy this link to share these career titles. Your favorites and answers are unchanged.';input.focus();input.select();}
 }
 function downloadSavedCareers(){
  const ids=[...new Set(favorites.filter(knownFavorite).map(id=>canonicalId(id)||id))];if(!ids.length)return;

@@ -22,14 +22,14 @@ export function home(){
   <div class="home-intro-copy">
    <p class="home-kicker">Your future in health &amp; science</p>
    <h1 id="home-heading">Explore<br>healthcare <em>careers</em></h1>
-   <p class="home-lede">Read about healthcare careers, including daily work, education and pay.</p>
+   <p class="home-lede">See what each job is like day to day, the training it takes and what it pays.</p>
    <a class="home-button" href="#career-map">Explore ${publishedCareerCount} career profiles <span aria-hidden="true">→</span></a>
   </div>
   <aside class="home-start" aria-labelledby="home-start-heading">
    <h2 id="home-start-heading">Where would you like to start?</h2>
-   <a href="#assessment"><span class="home-step" aria-hidden="true">01</span><span><strong>Find my match</strong><small>Explore careers through your interests and preferences.</small></span>${arrow}</a>
+   <a href="#assessment"><span class="home-step" aria-hidden="true">01</span><span><strong>Find my match</strong><small>Answer a few questions and see careers that fit your interests.</small></span>${arrow}</a>
    <a href="#favorites"><span class="home-step" aria-hidden="true">02</span><span><strong>Save &amp; compare</strong><small>Build a shortlist. Compare up to three careers side by side.</small></span>${arrow}</a>
-   <a href="#news"><span class="home-step" aria-hidden="true">03</span><span><strong>Healthcare news and resources</strong><small>Explore healthcare news, career articles and guides.</small></span>${arrow}</a>
+   <a href="#news"><span class="home-step" aria-hidden="true">03</span><span><strong>Healthcare news and resources</strong><small>Read healthcare news, career articles and guides.</small></span>${arrow}</a>
   </aside>
  </section>
  <section class="home-discover" aria-labelledby="home-discover-heading">
@@ -40,7 +40,7 @@ export function home(){
  </div>
  <section class="home-compare" aria-labelledby="home-compare-heading">
  <div class="wrap home-compare-inner">
-  <div class="home-compare-copy"><h2 id="home-compare-heading">Compare saved careers</h2><p>Save careers that interest you, then compare up to three. Look beyond the title at preparation, pay, daily work and the rewards and challenges of each path.</p><a class="home-button" href="#favorites">Open my saved careers <span aria-hidden="true">→</span></a><p class="home-storage-note">Your favorites are saved in this browser.</p></div>
+  <div class="home-compare-copy"><h2 id="home-compare-heading">Compare saved careers</h2><p>Save careers that interest you, then compare up to three. Look beyond the title at preparation, pay, daily work and the rewards and challenges of each path.</p><a class="home-button" href="#favorites">Open my favorites <span aria-hidden="true">→</span></a><p class="home-storage-note">Your favorites are saved in this browser.</p></div>
   <div class="home-compare-guide"><h3>Topics to compare</h3><ul><li><span>Preparation</span><small>Education, training &amp; credentials</small></li><li><span>The work</span><small>Settings, tasks &amp; skills</small></li><li><span>Pay and career growth</span><small>Pay, outlook &amp; career growth</small></li><li><span>The trade-offs</span><small>Rewards, challenges &amp; demands</small></li></ul><a class="home-text-link" href="#compare">Explore the comparison tool <span aria-hidden="true">→</span></a></div>
  </div>
  </section>
