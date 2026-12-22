@@ -298,7 +298,7 @@ body,body:has(.inner-editorial){animation:none!important}
 .empty-icon{color:var(--lg-muted);margin-bottom:8px}
 
 /* Details: Previous points back, quiet footer links, calm filter groups, fainter library word art */
-.inner-editorial nav[aria-label="Career result pages"] .btn:first-child::after{content:none}
+.inner-editorial nav[aria-label="Career result pages"] .btn:first-child::after{content:none!important}
 .inner-editorial nav[aria-label="Career result pages"] .btn:first-child::before{content:"← " / ""}
 .footer a::after{content:none!important}
 .finder-range{border:1px solid var(--lg-line)!important;border-radius:16px!important}
