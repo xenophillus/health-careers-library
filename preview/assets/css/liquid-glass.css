@@ -332,3 +332,11 @@ body[data-hcx-bg=home] #hcx-bg::after{opacity:.55}
 .library-search,.news-filter-panel{--ctl-r:14px;--gap:20px;border-radius:calc(var(--ctl-r) + var(--gap))!important}
 @media(max-width:700px){.library-search,.news-filter-panel{--gap:16px}}
 .library-search input,.library-search .btn,.news-filter-panel select,.news-filter-panel button,#opportunity-reset,#news-reset{border-radius:var(--ctl-r)!important}
+
+/* ---------- 11. Polish (Dec 22) ---------- */
+/* Desktop home: the heartbeat fades out under the "Where would you like to start?" column so its text sits on calm space */
+@media(min-width:701px){body[data-hcx-bg=home] #hcx-bg::after{
+  -webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,.55),#000 30%,#000 48%,rgba(0,0,0,.12) 60%,rgba(0,0,0,.12));
+  mask-image:linear-gradient(90deg,rgba(0,0,0,.55),#000 30%,#000 48%,rgba(0,0,0,.12) 60%,rgba(0,0,0,.12))}}
+/* Source-check dates stay on one line */
+.hcx-nowrap{white-space:nowrap}

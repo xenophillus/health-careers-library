@@ -4,7 +4,7 @@ import {careerMap} from '../../data/career-map.js';
 import {esc} from '../dom.js';
 const ids=careerMap.map(c=>c.id);
 const careers=item=>item.careerIds.length?`<p>Explore related careers: ${item.careerIds.map(id=>`<a href="#career-map/${id}">${esc(careerMap.find(c=>c.id===id).title)}</a>`).join(' · ')}</p>`:item.relatedCareerNames?.length?`<p>Career connections: ${item.relatedCareerNames.map(esc).join(' · ')}</p>`:'';
-const source=item=>`<p><a href="${esc(item.sourceUrl)}" target="_blank" rel="noopener noreferrer">${esc(item.sourceLabel)}</a> · Checked ${esc(item.checkedAt)}</p>`;
+const source=item=>`<p><a href="${esc(item.sourceUrl)}" target="_blank" rel="noopener noreferrer">${esc(item.sourceLabel)}</a> · <span class="hcx-nowrap">Checked ${esc(item.checkedAt)}</span></p>`;
 const date=(value,zone)=>{if(!value)return 'Not listed';try{return new Intl.DateTimeFormat('en-US',{dateStyle:'medium',timeStyle:'short',timeZone:zone||'UTC'}).format(new Date(value))+' ('+(zone||'UTC')+')';}catch{return value;}};
 
 const opportunityFilters={format:'',type:'',availability:'current'};
