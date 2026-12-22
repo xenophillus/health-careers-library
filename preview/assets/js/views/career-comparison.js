@@ -1,6 +1,7 @@
 import {favorites} from '../favorites.js';
 import {esc} from '../dom.js';
 import {careerEmoji} from '../career-emoji.js';
+import {icon as svgIcon} from '../icons.js';
 import {manuscriptMarkup} from '../manuscript.js';
 import {canonicalProfileState,loadCanonicalProfile,safeSourceUrl} from '../canonical-profiles.js';
 import {reviewedProfileSummaries} from '../../data/reviewed-profile-summaries.js';
@@ -29,7 +30,7 @@ function pay(id){
 }
 function careerLabel(c,index){return `<span class="compare-color compare-color-${index}" aria-hidden="true"></span><span>${esc(c.title)}</span>`;}
 function row(title,icon,selected,body,description=''){
- return `<section class="compare-topic-section"><h2><span class="compare-topic-icon" aria-hidden="true">${icon}</span>${esc(title)}</h2>${description?`<p class="compare-row-note">${esc(description)}</p>`:''}<div class="compare-grid" style="--compare-count:${selected.length}">${selected.map((c,i)=>`<article class="compare-detail compare-accent-${i}"><h3 class="compare-career-label">${careerLabel(c,i)}</h3>${body(c.id)}</article>`).join('')}</div></section>`;
+ return `<section class="compare-topic-section"><h2><span class="compare-topic-icon" aria-hidden="true">${svgIcon(icon)}</span>${esc(title)}</h2>${description?`<p class="compare-row-note">${esc(description)}</p>`:''}<div class="compare-grid" style="--compare-count:${selected.length}">${selected.map((c,i)=>`<article class="compare-detail compare-accent-${i}"><h3 class="compare-career-label">${careerLabel(c,i)}</h3>${body(c.id)}</article>`).join('')}</div></section>`;
 }
 function salaryVisual(selected){
  const cohort=comparablePay(selected.filter(c=>{const value=canonicalProfileState(c.id);return value.status==='ready'&&!value.profile.sections.find(s=>s.ordinal===9)?.held;}).map(c=>c.id));
@@ -42,8 +43,8 @@ export function comparisonPanel(){
  if(selected.length<2)return `<div class="compare-empty"><span aria-hidden="true">◫</span><h2>Choose ${2-selected.length} more career${selected.length?'':'s'} to compare</h2><p>Select two or three favorites above. Your saved list stays unchanged.</p></div>`;
  if(selected.some(c=>canonicalProfileState(c.id).status==='idle'))return '<div class="compare-empty" role="status"><h2>Loading career details…</h2><p>Your selected careers are being prepared for comparison.</p></div>';
  const topic=comparisonTopics.find(t=>t.id===comparisonState.topic)||comparisonTopics[0];
- if(topic.id==='overview')return salaryVisual(selected)+row('Education routes','🎓',selected,education,'Compare the route and prerequisites, not just a degree name. Program length is not inferred.')+row('Benefits & challenges','☀',selected,id=>sourceSection(id,11),'Career rewards and trade-offs. Employer benefits such as insurance and paid leave vary by job.');
- if(topic.id==='education')return row('Education & training','🎓',selected,id=>education(id)+`<details class="compare-more"><summary>Read education details</summary>${sourceSection(id,7)}</details>`);
+ if(topic.id==='overview')return salaryVisual(selected)+row('Education routes','cap',selected,education,'Compare the route and prerequisites, not just a degree name. Program length is not inferred.')+row('Benefits & challenges','sun',selected,id=>sourceSection(id,11),'Career rewards and trade-offs. Employer benefits such as insurance and paid leave vary by job.');
+ if(topic.id==='education')return row('Education & training','cap',selected,id=>education(id)+`<details class="compare-more"><summary>Read education details</summary>${sourceSection(id,7)}</details>`);
  if(topic.id==='pay')return salaryVisual(selected)+row('Pay figures & outlook','↗',selected,id=>pay(id)+`<details class="compare-more"><summary>Read salary & outlook details</summary>${sourceSection(id,9)}</details>`,'Read the type, date, geography and occupation with each figure. Employer ranges are examples, not national medians.');
  if(topic.id==='work')return row('Daily responsibilities','◷',selected,id=>sourceSection(id,2))+row('Work setting & schedule','◷',selected,id=>sourceSection(id,4));
  return row(topic.label,topic.icon,selected,id=>sourceSection(id,topic.section),topic.id==='rewards'?'Career rewards and trade-offs. Employer benefits vary by job.':'');
@@ -54,7 +55,7 @@ export function careerComparison(){
  return `<div class="wrap career-comparison"><div class="compare-heading"><div><a class="compare-back" href="#favorites">← Your saved careers</a><p class="eyebrow">Explore the differences</p><h1 id="comparison-heading" tabindex="-1">Compare your careers</h1><p class="subhead">Put two or three favorites side by side. Find the work, preparation and trade-offs that matter to you.</p></div><button type="button" class="btn secondary compare-print" data-compare-print>Print comparison</button></div>
  <section class="compare-picker" aria-labelledby="compare-picker-heading"><div class="compare-picker-heading"><h2 id="compare-picker-heading">Choose from your favorites</h2><strong id="compare-selection-count">${count} of ${COMPARISON_MAX} selected</strong></div><p id="compare-selection-help">Compare up to three at a time so the details stay readable. Removing a career here keeps it in Favorites.</p>${eligible.length?`<div class="compare-choices">${eligible.map(c=>{const selected=comparisonState.ids.includes(c.id),disabled=!selected&&count>=COMPARISON_MAX;return `<label class="compare-choice ${selected?'is-selected':''} ${disabled?'is-unavailable':''}"><input type="checkbox" data-compare-id="${esc(c.id)}" ${selected?'checked':''} ${disabled?'disabled':''} aria-describedby="compare-selection-help"><span aria-hidden="true">${careerEmoji(c.career)}</span><span>${esc(c.title)}</span></label>`;}).join('')}</div>`:'<p>No current careers saved yet. Open a career profile and choose “Add to Favorites.”</p>'}${saved.some(c=>!c.canonical)?'<p class="compare-missing">Some legacy favorites do not have an exact current profile match. They remain saved, but cannot be compared.</p>':''}<div class="compare-picker-actions"><a class="compare-link" href="#library">Find more careers →</a>${count>=COMPARISON_MAX?'<span>Uncheck one to choose a different career.</span>':''}</div></section>
  <div class="compare-status sr-only" id="compare-status" role="status" aria-live="polite"></div>
- ${count>=2?`<nav class="compare-topics" aria-label="Comparison topics">${comparisonTopics.map(t=>`<button type="button" data-compare-topic="${t.id}" aria-pressed="${comparisonState.topic===t.id}" aria-controls="comparison-panel"><span aria-hidden="true">${t.icon}</span>${esc(t.label)}</button>`).join('')}</nav>`:''}
+ ${count>=2?`<nav class="compare-topics" aria-label="Comparison topics">${comparisonTopics.map(t=>`<button type="button" data-compare-topic="${t.id}" aria-pressed="${comparisonState.topic===t.id}" aria-controls="comparison-panel"><span aria-hidden="true">${svgIcon(t.icon,16)}</span>${esc(t.label)}</button>`).join('')}</nav>`:''}
  <div id="comparison-panel" aria-busy="false">${comparisonPanel()}</div>
  <p class="compare-source-note">Details reflect the library’s current draft profiles and their cited sources; this comparison does not add a new fact-check. A missing figure means the information is unavailable for this comparison, not that the career has no opportunities. No scores or “best career” ranking are assigned.</p></div>`;
 }

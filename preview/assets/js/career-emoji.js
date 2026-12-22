@@ -1,4 +1,4 @@
-// Decorative object symbols only. Exact-role overrides precede canonical pathway fallback.
-export const pathwayEmoji=Object.freeze({'Therapeutic Services':'🩺','Diagnostic Services':'🔬','Health Informatics':'💻','Support Services':'⚙️','Biotechnology Research and Development':'🧬'});
-export const careerEmojiOverrides=Object.freeze({veterinarian:'🐾',registerednurse:'🩺',respiratorytherapist:'🫁',medicallaboratoryscientist:'🔬',emergencymedicaltechnician:'🚑',healthinformationtechnician:'💻',communityhealthworker:'🤝',dentalassistant:'🦷',dentalhygienist:'🦷',dentallabtechnician:'🦷',dentist:'🦷',pharmacist:'💊',pharmacytechnician:'💊',optometrist:'👁️',ophthalmictechnician:'👁️',ophthalmictechniciantechnologist:'👁️',ophthalmicdispensingoptician:'👓'});
-export function careerEmoji(c){return careerEmojiOverrides[c.id]||pathwayEmoji[c.primaryPathway||c.pathways?.[0]]||'🏥';}
+// Pathway line icons (decorative; the pathway is always named in text nearby).
+import {icon} from './icons.js';
+export const pathwayIcon=Object.freeze({'Therapeutic Services':'stethoscope','Diagnostic Services':'microscope','Health Informatics':'monitor','Support Services':'wrench','Biotechnology Research and Development':'dna'});
+export function careerEmoji(c){return icon(pathwayIcon[c.primaryPathway||c.pathways?.[0]]||'hospital');}

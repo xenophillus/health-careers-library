@@ -21,7 +21,7 @@ export function home(){
  <section class="home-intro" aria-labelledby="home-heading">
   <div class="home-intro-copy">
    <p class="home-kicker">Your future in health &amp; science</p>
-   <h1 id="home-heading">Explore<br>healthcare <em>careers.</em></h1>
+   <h1 id="home-heading">Explore<br>healthcare <em>careers</em></h1>
    <p class="home-lede">Read about healthcare careers, including daily work, education and pay.</p>
    <a class="home-button" href="#career-map">Explore ${publishedCareerCount} career profiles <span aria-hidden="true">→</span></a>
   </div>

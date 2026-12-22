@@ -5,15 +5,15 @@ import {safeSourceUrl} from './canonical-profiles.js';
 
 export const COMPARISON_MAX=3;
 export const comparisonTopics=[
- {id:'overview',label:'At a glance',icon:'◫'},
- {id:'education',label:'Education',icon:'🎓',section:7},
- {id:'pay',label:'Pay & outlook',icon:'↗',section:9},
- {id:'work',label:'Workday & setting',icon:'◷',sections:[2,4]},
- {id:'credentials',label:'Credentials',icon:'✓',section:8},
- {id:'skills',label:'Skills',icon:'✦',section:5},
- {id:'demands',label:'Demands',icon:'⚖',section:6},
- {id:'rewards',label:'Benefits & challenges',icon:'☀',section:11},
- {id:'growth',label:'Advancement',icon:'↗',section:10}
+ {id:'overview',label:'At a glance',icon:'grid'},
+ {id:'education',label:'Education',icon:'cap',section:7},
+ {id:'pay',label:'Pay & outlook',icon:'trend',section:9},
+ {id:'work',label:'Workday & setting',icon:'clock',sections:[2,4]},
+ {id:'credentials',label:'Credentials',icon:'badge',section:8},
+ {id:'skills',label:'Skills',icon:'bulb',section:5},
+ {id:'demands',label:'Demands',icon:'scale',section:6},
+ {id:'rewards',label:'Benefits & challenges',icon:'sun',section:11},
+ {id:'growth',label:'Advancement',icon:'growth',section:10}
 ];
 export const comparisonState={ids:[],initialized:false,topic:'overview'};
 export function savedComparisonCareers(ids){
