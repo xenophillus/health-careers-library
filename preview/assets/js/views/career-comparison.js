@@ -40,7 +40,7 @@ function salaryVisual(selected){
 }
 export function comparisonPanel(){
  const selected=comparisonState.ids.map(id=>savedComparisonCareers(favorites).find(c=>c.id===id)).filter(Boolean);
- if(selected.length<2)return `<div class="compare-empty"><span aria-hidden="true">◫</span><h2>Choose ${2-selected.length} more career${selected.length?'':'s'} to compare</h2><p>Select two or three favorites above. Your saved list stays unchanged.</p></div>`;
+ if(selected.length<2)return `<div class="compare-empty"><span class="empty-icon" aria-hidden="true">${svgIcon('grid',28)}</span><h2>Choose ${2-selected.length} more career${selected.length?'':'s'} to compare</h2><p>Select two or three favorites above. Your saved list stays unchanged.</p></div>`;
  if(selected.some(c=>canonicalProfileState(c.id).status==='idle'))return '<div class="compare-empty" role="status"><h2>Loading career details…</h2><p>Your selected careers are being prepared for comparison.</p></div>';
  const topic=comparisonTopics.find(t=>t.id===comparisonState.topic)||comparisonTopics[0];
  if(topic.id==='overview')return salaryVisual(selected)+row('Education routes','cap',selected,education,'Compare the route and prerequisites, not just a degree name. Program length is not inferred.')+row('Benefits & challenges','sun',selected,id=>sourceSection(id,11),'Career rewards and trade-offs. Employer benefits such as insurance and paid leave vary by job.');

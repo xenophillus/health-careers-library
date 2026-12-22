@@ -340,3 +340,6 @@ body[data-hcx-bg=home] #hcx-bg::after{opacity:.55}
   mask-image:linear-gradient(90deg,rgba(0,0,0,.55),#000 30%,#000 48%,rgba(0,0,0,.12) 60%,rgba(0,0,0,.12))}}
 /* Source-check dates stay on one line */
 .hcx-nowrap{white-space:nowrap}
+/* More cards that lost their side padding to the older flat layout (found by measuring every glass card) */
+.compare-launch,.compare-empty,.inner-editorial .feature,.inner-editorial .hosa-school-interest,.inner-editorial .map-card.news-source-card,.feature,.map-card.news-source-card{padding:24px!important}
+@media(max-width:700px){.compare-launch,.compare-empty,.inner-editorial .feature,.inner-editorial .hosa-school-interest,.inner-editorial .map-card.news-source-card,.feature,.map-card.news-source-card{padding:20px!important}}
