@@ -373,3 +373,7 @@ main label strong,main span[style*="650"],.compare-value strong{font-weight:600!
 .inner-editorial .btn::after,.inner-editorial .actions .btn.secondary::after,.inner-editorial nav[aria-label="Career result pages"] .btn::before,.btn::after,.home-button::after{content:none!important}
 /* No arrows on the career list rows either; the whole row is the link */
 .inner-editorial .compact-career::after,.compact-career::after{content:none!important}
+/* No arrows anywhere: drop the ↗ icons on Home and the arrows styles add after links (print still shows link addresses) */
+.home-arrow{display:none!important}
+.home-start>a{grid-template-columns:minmax(0,1fr)!important}
+@media screen{.inner-editorial .canonical-section a[target="_blank"]::after,.inner-editorial .opportunity-cta::after,.footer a::after{content:none!important}}
