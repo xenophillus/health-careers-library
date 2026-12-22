@@ -371,3 +371,5 @@ main label strong,main span[style*="650"],.compare-value strong{font-weight:600!
 
 /* No arrows on buttons: the label says where it goes */
 .inner-editorial .btn::after,.inner-editorial .actions .btn.secondary::after,.inner-editorial nav[aria-label="Career result pages"] .btn::before,.btn::after,.home-button::after{content:none!important}
+/* No arrows on the career list rows either; the whole row is the link */
+.inner-editorial .compact-career::after,.compact-career::after{content:none!important}
