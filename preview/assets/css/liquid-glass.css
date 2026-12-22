@@ -299,7 +299,6 @@ body,body:has(.inner-editorial){animation:none!important}
 
 /* Details: Previous points back, quiet footer links, calm filter groups, fainter library word art */
 .inner-editorial nav[aria-label="Career result pages"] .btn:first-child::after{content:none!important}
-.inner-editorial nav[aria-label="Career result pages"] .btn:first-child::before{content:"← " / ""}
 .footer a::after{content:none!important}
 .finder-range{border:1px solid var(--lg-line)!important;border-radius:16px!important}
 body[data-hcx-bg=library] #hcx-bg::after{opacity:.22}
@@ -369,3 +368,6 @@ main p,main li{text-wrap:pretty}
 .home-text-link,.hosa-interest{font-size:15px!important;font-weight:600!important}
 .home-career-caption p,.home-photo-credit,.home-photo-credit a,.home-careers + p a,.home-careers + p{font-size:14px!important}
 main label strong,main span[style*="650"],.compare-value strong{font-weight:600!important}
+
+/* No arrows on buttons: the label says where it goes */
+.inner-editorial .btn::after,.inner-editorial .actions .btn.secondary::after,.inner-editorial nav[aria-label="Career result pages"] .btn::before,.btn::after,.home-button::after{content:none!important}
