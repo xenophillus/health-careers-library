@@ -36,6 +36,49 @@ export const healthcareNewsSources = [
 
 export const experiences = [
   {
+    "id": "anato-bee-virtual-qualifier-2027",
+    "title": "Anato-Bee: online anatomy competition",
+    "summary": "Explore anatomy, embryology and histology through a national virtual qualifying competition for high school students.",
+    "format": "Virtual",
+    "formatKey": "virtual",
+    "type": "Competition",
+    "region": "U.S. / online",
+    "location": "Online via Zoom; chapter assignment coordinated by the organizer",
+    "status": "Registration open",
+    "dateLabel": "January 30, 2027",
+    "timeLabel": "Two-hour virtual competition; exact start time not confirmed",
+    "eligibility": "High school students; register with a parent or guardian.",
+    "deadlineLabel": "Check the registration page for current details.",
+    "cost": "Free",
+    "sourceUrl": "https://anatobee.org/forms-and-registration",
+    "sourceLabel": "Anato-Bee",
+    "additionalSources": [
+      "https://anatobee.org/competition-overview"
+    ],
+    "checkedAt": "2026-12-28",
+    "startAt": null,
+    "endAt": null,
+    "deadlineAt": null,
+    "timezone": null,
+    "endDate": "2027-01-30",
+    "careerIds": [
+      "physicianmddo",
+      "medicallaboratoryscientist"
+    ],
+    "availability": "open",
+    "learn": [
+      "Explore human anatomy, embryology and histology through competition questions and practical identification.",
+      "The practical exam includes photographs of human donor anatomy. Review the format with a parent or guardian before registering."
+    ],
+    "participation": "Register with a parent or guardian. A webcam and microphone are required for the virtual competition. The organizer coordinates chapter assignment; a Salina host has not been confirmed.",
+    "organizerTiming": "Anato-Bee’s 2027 U.S. virtual qualifier is January 30, 2027, on Zoom. The session lasts two hours; check the organizer’s registration instructions for timing.",
+    "careerContext": "Knowledge of anatomy supports many healthcare careers, including medicine and laboratory science.",
+    "nextStep": "Read the competition overview and register with a parent or guardian if you want to participate.",
+    "ctaLabel": "View registration",
+    "nextStepUrl": "https://anatobee.org/forms-and-registration",
+    "registrationVerified": true
+  },
+  {
     "id": "srhc-clinic-careers-collective-2026",
     "title": "1st Annual Clinic Careers Collective",
     "summary": "Explore how teams work in specialty clinics at Salina Regional Health Center’s Clinic Careers Collective.",
@@ -81,12 +124,12 @@ export const experiences = [
     "status": "Registration open",
     "dateLabel": "February 17, 2027",
     "timeLabel": "9 a.m.–12:30 p.m. Central",
-    "eligibility": "Kansas students and schools; minimum age or grade not stated in the 2027 announcement.",
+    "eligibility": "Students of all ages and grade levels are welcome.",
     "deadlineLabel": "Student registration deadline not confirmed",
     "cost": "Free",
     "sourceUrl": "https://www.kha-net.org/criticalissues/healthcareworkforce/healthcareers/health-care-virtual-career-day-resources/",
     "sourceLabel": "Kansas Hospital Association",
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-28",
     "startAt": "2027-02-17T09:00:00-06:00",
     "endAt": "2027-02-17T12:30:00-06:00",
     "deadlineAt": null,
@@ -102,15 +145,19 @@ export const experiences = [
     "availability": "open",
     "learn": [
       "Watch workplace videos and ask healthcare professionals about their roles during the live event.",
-      "Prepare a question about a career’s daily work or training."
+      "Prepare a question about a career’s daily work or training.",
+      "Registrants receive event links, resources and recordings."
     ],
     "nextStep": "Ask your teacher or counselor whether your school plans to join as a group.",
     "ctaLabel": "View the schedule and registration",
     "nextStepUrl": "https://www.kha-net.org/criticalissues/healthcareworkforce/healthcareers/health-care-virtual-career-day-resources/",
     "careerContext": "Explore these related roles and consider which parts of their work interest you.",
-    "participation": "Free for Kansas students. Registration is open; ask a teacher or counselor if your school plans to watch together.",
+    "participation": "Free for students of all ages and grade levels. Registration is open. Registrants receive links, resources and recordings; ask a teacher or counselor if your school plans to watch together.",
     "organizerTiming": "Wednesday, February 17, 2027, 9 a.m.–12:30 p.m. Central. Hosted online by the Kansas Hospital Association and its education partners.",
-    "registrationVerified": true
+    "registrationVerified": true,
+    "additionalSources": [
+      "https://www.kha-net.org/communications/currentreportarticles/register-for-the-kansas-virtual-health-care-career-day-%E2%80%93-feb.-17-2027_179752.aspx"
+    ]
   },
   {
     "id": "srhc-student-volunteer",
@@ -118,15 +165,15 @@ export const experiences = [
     "summary": "Support hospital staff while learning how departments work. Duties are nonclinical.",
     "format": "In person",
     "location": "Salina Regional Health Center, Salina, Kansas",
-    "status": "Annual program; next cycle not announced",
-    "dateLabel": "Summer; next dates not announced",
+    "status": "Applications reopen March 2027",
+    "dateLabel": "Summer 2027; exact dates not announced",
     "timeLabel": "Arranged with the department",
     "eligibility": "The overview requires students to be in high school when applying and meet hospital requirements. The posted 2026 guide lists a 2.5 GPA, interview and orientation; next-cycle rules need confirmation.",
-    "deadlineLabel": "Materials normally posted mid-March to mid-April; no 2027 deadline published",
+    "deadlineLabel": "Applications reopen March 2027; deadline not yet published",
     "cost": "Next-cycle cost unknown; the 2026 guide lists a $10 shirt",
     "sourceUrl": "https://www.srhc.com/about-us/volunteers/student-volunteers.php",
     "sourceLabel": "Salina Regional Health Center",
-    "checkedAt": "2026-10-31",
+    "checkedAt": "2026-12-28",
     "startAt": null,
     "endAt": null,
     "deadlineAt": null,
@@ -137,7 +184,8 @@ export const experiences = [
     ],
     "note": "Assignments are limited and chosen by the hospital; volunteering does not provide clinical training.",
     "additionalSources": [
-      "https://www.srhc.com/about-us/volunteers/student-volunteers-information.php"
+      "https://www.srhc.com/about-us/volunteers/student-volunteers-information.php",
+      "https://www.srhc.com/about-us/volunteers/student-volunteers-sign-up.php"
     ],
     "type": "Volunteering",
     "formatKey": "in-person",
@@ -147,12 +195,12 @@ export const experiences = [
       "Help hospital staff with nonclinical duties in an assigned department.",
       "Practice reliability and teamwork while learning how hospital departments operate."
     ],
-    "nextStep": "Review the program overview with a parent or counselor. Look for the next summer’s materials before applying; check that you can commit at least 30 hours.",
-    "ctaLabel": "View volunteer program overview",
+    "nextStep": "Review the program with a parent or counselor. Check the application page in March 2027 for the new materials and required time commitment.",
+    "ctaLabel": "Check application status",
     "careerContext": "Explore these related roles and consider which parts of their work interest you.",
-    "nextStepUrl": "https://www.srhc.com/about-us/volunteers/student-volunteers.php",
-    "participation": "High-school students contribute at least 30 summer hours, helping hospital staff with nonclinical assignments while building teamwork and reliability. Explore the application guide with a parent or counselor.",
-    "organizerTiming": "An annual summer program organized by Salina Regional Health Center. Next summer’s dates will be announced; application materials typically appear from mid-March to mid-April."
+    "nextStepUrl": "https://www.srhc.com/about-us/volunteers/student-volunteers-sign-up.php",
+    "participation": "High school students help hospital staff with nonclinical assignments while building teamwork and reliability. Review eligibility and the required summer time commitment when the new application materials are available.",
+    "organizerTiming": "An annual summer program organized by Salina Regional Health Center. Applications reopen March 2027; exact summer dates and application deadline have not been announced."
   },
   {
     "id": "srhc-professional-observation",
@@ -361,7 +409,7 @@ export const experiences = [
     "organizerTiming": "Organized by Kansas HOSA at the Hyatt Regency / Century II in Wichita, March 1–2, 2027."
   },
   {
-    "checkedAt": "2026-10-31",
+    "checkedAt": "2026-12-28",
     "startAt": null,
     "endAt": null,
     "deadlineAt": null,
@@ -374,21 +422,20 @@ export const experiences = [
     "title": "Kansas HOSA Fall Leadership Conference",
     "type": "Conference",
     "region": "Manhattan, Kansas",
-    "summary": "HOSA members get to explore healthcare through hands-on learning sessions, career activities and leadership development with their chapters.",
+    "summary": "HOSA members explored healthcare through hands-on learning sessions, career activities and leadership development with their chapters at the November 5, 2026 conference.",
     "learn": [
       "Practice healthcare-related skills in educational sessions.",
       "Build chapter teamwork and prepare for future competitive events; this conference does not hold official competitions."
     ],
-    "eligibility": "For current-year affiliated HOSA members attending through their chapter. Chapter advisors register students; any invited-guest arrangements require organizer approval.",
+    "eligibility": "The November 5 event was for current-year affiliated HOSA members attending through their chapters.",
     "location": "Kansas State University Student Union, Manhattan, Kansas",
     "dateLabel": "November 5, 2026",
     "endDate": "2026-11-05",
-    "deadlineDate": "2026-10-21",
-    "timeLabel": "8 a.m. check-in; 9 a.m.–3:30 p.m. program. Calendar does not specify timezone.",
-    "deadlineLabel": "Chapter registration closed October 21, 2026",
-    "cost": "$40 student-member registration in the 2026–27 calendar; additional travel costs may apply.",
-    "note": "Registration is closed. Students already registered should coordinate attendance with their chapter advisor.",
-    "nextStep": "If your chapter registered you, ask your advisor about the schedule and travel arrangements.",
+    "timeLabel": "2026 event: 8 a.m. check-in; 9 a.m.–3:30 p.m. program",
+    "deadlineLabel": "The November 5, 2026 event has ended.",
+    "cost": "The 2026 conference listed $40 student-member registration; future costs are not announced.",
+    "note": "The November 5, 2026 conference has ended. A next date has not been announced.",
+    "nextStep": "Check with your HOSA chapter advisor for information about future leadership events.",
     "ctaLabel": "Kansas HOSA Fall Leadership Conference details",
     "sourceUrl": "https://www.kansashosa.org/fall-leadership-conference",
     "sourceLabel": "Kansas HOSA conference guide and 2026–27 calendar",
@@ -400,8 +447,9 @@ export const experiences = [
       "pharmacytechnician"
     ],
     "nextStepUrl": "https://www.kansashosa.org/fall-leadership-conference",
-    "participation": "Current-year HOSA members attend with their chapters. Student registration is $40. Registration closed October 21; students already registered can work with their advisor on the schedule and travel plans.",
-    "organizerTiming": "Organized by Kansas HOSA at Kansas State University’s Student Union in Manhattan on November 5, 2026. Check-in begins at 8 a.m., with the program from 9 a.m. to 3:30 p.m.; confirm local timing with your advisor."
+    "participation": "At the November 5 event, current-year HOSA members attended with their chapters. The conference offered educational sessions and leadership activities rather than official competitions.",
+    "organizerTiming": "Kansas HOSA hosted the fall conference at Kansas State University’s Student Union in Manhattan on November 5, 2026. The next date has not been announced.",
+    "status": "Past event; next date not announced"
   },
   {
     "checkedAt": "2026-10-31",
@@ -817,6 +865,102 @@ export const experiences = [
 ];
 
 export const healthcareNews = [
+  {
+    "id": "kha-dental-care-access-dec-2026",
+    "title": "Why dental care access matters in Kansas",
+    "sourceUrl": "https://www.kha-net.org/criticalissues/qualityandpatientsafety/quality/qualitykhcresources/d179757.aspx?type=view",
+    "sourceLabel": "Kansas Hospital Association",
+    "summary": "Kansas recorded 11,645 emergency department visits for non-traumatic dental conditions among residents aged 5 and older in FY2025. Saline County was among counties with rates significantly above the national benchmark.",
+    "evidenceStage": "FY2025 population-based visit data; not a measure of individual hospital quality",
+    "careerIds": [
+      "dentalhygienist",
+      "publichealthanalyst"
+    ],
+    "topics": [
+      "Kansas",
+      "Public health",
+      "Dental care"
+    ],
+    "checkedAt": "2026-12-28",
+    "featured": false,
+    "publishedAt": "2026-12-23",
+    "whyItMatters": "Dental problems can lead to emergency care. These visit counts help communities identify where access to dental care deserves closer study, but they do not establish why each visit occurred.",
+    "careerConnection": "Dental hygienists help prevent oral disease and educate patients. Public health analysts examine community-level patterns and identify questions for further investigation.",
+    "studentQuestion": "What other information would help you understand why dental-related emergency department visits are more common in a community?",
+    "activity": "Identify one measure of dental care access and one potential barrier to receiving routine care."
+  },
+  {
+    "id": "who-unsw-emergency-preparedness-dec-2026",
+    "title": "How healthcare teams prepare for emergencies",
+    "sourceUrl": "https://www.who.int/news/item/22-12-2026-who-and-the-university-of-new-south-wales-strengthen-collaboration-to-improve-health-emergency-preparedness",
+    "sourceLabel": "World Health Organization",
+    "summary": "WHO and Australia’s University of New South Wales announced a two-year collaboration to improve health emergency preparedness through simulations, reviews of emergency responses and applied research.",
+    "evidenceStage": "New collaboration and planned work; outcomes not yet reported",
+    "careerIds": [
+      "epidemiologist",
+      "publichealthanalyst",
+      "researchscientist"
+    ],
+    "topics": [
+      "Global health",
+      "Public health",
+      "Emergency preparedness"
+    ],
+    "checkedAt": "2026-12-28",
+    "featured": false,
+    "publishedAt": "2026-12-22",
+    "whyItMatters": "Practice exercises and reviews can help teams identify gaps in emergency response before the next crisis.",
+    "careerConnection": "Epidemiologists study health threats, public health analysts identify patterns and gaps, and researchers evaluate ways to strengthen emergency preparedness.",
+    "studentQuestion": "Why would a healthcare team review its response after an emergency?",
+    "activity": "Imagine a simulated public health emergency. Name one task to practice and one piece of evidence to collect about the response."
+  },
+  {
+    "id": "fda-multi-cancer-detection-dec-2026",
+    "title": "FDA approves a new multi-cancer detection test",
+    "sourceUrl": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+    "sourceLabel": "U.S. Food and Drug Administration",
+    "summary": "The FDA approved the first multi-cancer detection blood test, Galleri, for prescription use in adults 50 and older who are not already being evaluated for suspected cancer. The test looks for DNA signals associated with multiple cancers.",
+    "evidenceStage": "FDA approval; not a general screening recommendation or a stand-alone diagnosis",
+    "careerIds": [
+      "medicallaboratoryscientist",
+      "physicianmddo"
+    ],
+    "topics": [
+      "Diagnostic Services",
+      "Medical technology"
+    ],
+    "checkedAt": "2026-12-28",
+    "featured": false,
+    "publishedAt": "2026-12-15",
+    "whyItMatters": "A negative result does not rule out cancer, and the test does not replace recommended routine cancer screening. A positive signal needs further clinical evaluation.",
+    "careerConnection": "Laboratory professionals analyze samples, while clinicians interpret results in the context of a patient’s health and recommend appropriate follow-up.",
+    "studentQuestion": "Why is detecting a signal different from diagnosing a disease?",
+    "activity": "Compare the laboratory scientist and physician profiles. Identify one responsibility of each in the testing process."
+  },
+  {
+    "id": "manhattan-tech-rural-health-professions-dec-2026",
+    "title": "Preparing Kansas students for rural healthcare careers",
+    "sourceUrl": "https://manhattantech.edu/rural-healthcare-professions-accelerator",
+    "sourceLabel": "Manhattan Area Technical College",
+    "summary": "Manhattan Tech and Wamego Health Center are launching a $2 million regional initiative that includes mobile career exploration, simulation, dual credit and training pathways such as CNA, CMA and phlebotomy. It serves Pottawatomie, Geary, Marshall and Wabaunsee counties.",
+    "evidenceStage": "Regional initiative announced; participation details and schedules pending",
+    "careerIds": [
+      "certifiednursingassistant",
+      "phlebotomist"
+    ],
+    "topics": [
+      "Kansas",
+      "Education & training",
+      "Rural health"
+    ],
+    "checkedAt": "2026-12-28",
+    "featured": false,
+    "publishedAt": "2026-12-08",
+    "whyItMatters": "Bringing exploration and training closer to students can help them learn about healthcare careers in communities where access to training may be limited.",
+    "careerConnection": "Students may explore different entry-level roles and training pathways in rural healthcare; this announcement is not an open application or Salina placement.",
+    "studentQuestion": "What could mobile training make easier for students in rural communities?",
+    "activity": "Compare the CNA and phlebotomist profiles and identify how their responsibilities and training differ."
+  },
   {
     "id": "kdhe-rural-referrals-dec-2026",
     "title": "Kansas looks for better ways to connect patients to care",
@@ -1254,6 +1398,32 @@ export const healthcareNews = [
 ];
 
 export const healthcareArticles = [
+  {
+    "id": "kansas-pharmacy-technician-registration-certification",
+    "title": "Becoming a pharmacy technician in Kansas: registration vs. certification",
+    "sourceUrl": "https://www.pharmacy.ks.gov/licensing-registration/pharmacy-technicians",
+    "sourceLabel": "Kansas Board of Pharmacy",
+    "summary": "Kansas registration and national certification are different steps. Initial registration does not require a private training course. A high school student in good standing may meet the state’s education requirement; registration must be approved before performing pharmacy technician duties. A Board-approved national certification exam is required before the first renewal.",
+    "evidenceStage": "Career guide; registration, exam eligibility and employer requirements are separate",
+    "careerIds": [
+      "pharmacytechnician",
+      "pharmacist"
+    ],
+    "topics": [
+      "Kansas",
+      "Career planning",
+      "Education & training"
+    ],
+    "checkedAt": "2026-12-28",
+    "featured": false,
+    "additionalSources": [
+      "https://info.nhanow.com/mediacenter/nha-extends-provisional-cert"
+    ],
+    "whyItMatters": "Students can explore entry into the profession without assuming that paying for a private course is required for initial registration. Check the state’s current requirements and the employer’s training expectations.",
+    "careerConnection": "Pharmacy technicians support pharmacists in preparing and dispensing medications. NHA offers provisional ExCPT certification to eligible students within 12 months of graduation who meet its other requirements, including training or supervised work experience. Check exam eligibility and the Board’s first-renewal requirements separately.",
+    "studentQuestion": "What is the difference between permission to work as a pharmacy technician in Kansas and qualifying for a national certification exam?",
+    "activity": "Read the Kansas Board registration information and NHA eligibility details. List one requirement for each and one question to ask a potential employer."
+  },
   {
     "id": "getting-into-biomedical-equipment-repair",
     "title": "Getting into biomedical equipment repair",
